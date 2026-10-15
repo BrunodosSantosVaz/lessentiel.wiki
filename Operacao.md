@@ -18,7 +18,7 @@ PDFs acima de 100 MB são recusados; PDFs digitalizados sem camada de texto não
 
 O primeiro commit de teste da branch substituta, `512aed2`, contém somente testes e reproduziu a perda do texto e as barras de 235 px no desktop e 621 px em 360 px de largura. A correção passou a extrair o artigo sintético em componentes e o texto já carregado da página pública relatada. Não se usa a página externa como dependência dos testes permanentes.
 
-A compilação de teste libera hosts sintéticos e usa um adaptador de permissão: nunca distribua esse build como pacote de uso real. Gere o ZIP por `npm run package:test` e confira `host_permissions` vazio e ausência do adaptador `__mlaTestPermissions`. A homologação final depende do novo teste no Edge pelo dono, conforme [[Correcao-26]].
+A compilação de teste libera hosts sintéticos e usa um adaptador de permissão: nunca distribua esse build como pacote de uso real. Gere o ZIP por `npm run package:test` e confira `host_permissions` contendo somente `file:///*` e ausência do adaptador `__mlaTestPermissions`. A homologação final depende do novo teste no Edge pelo dono, conforme [[Correcao-26]].
 
 ## Release e recuperação
 
@@ -41,3 +41,6 @@ Em perfil isolado, conferir barra clara/escura com Georgia, abrir Índice e conf
 ## Conferência da barra adaptativa #34
 
 Validar1920/1440/1280/1024/768/360px e retorno à largura inicial: uma linha, nenhum controle perdido e nenhum scroll horizontal. Conferir mouse, Enter/Espaço, Escape, foco ao recolher, preferências antigas, valores percentuais e impressão sem elementos da origem. O runner passa a ter vinte regressões; os nove aceites foram adaptados com autorização explícita do dono. Não distribuir o build de testes; gerar package:test e inspecionar o ZIP real.
+
+## Pacote e regressões #36
+O ZIP de teste mantém leitura ligada e testMode desligado; host_permissions deve conter somente file:///*, nunca HTTP/HTTPS globais. Build normal com flag desligada continua sem host local. Testar acesso file:// ligado/desligado, automação desligada com ativação manual, PDF retornando ao original sem ciclo e fonte realmente renderizada via CDP. Não usar screenshots de documentos privados nas evidências. As quatro opções de fonte existentes são distintas após corrigir o carregamento.

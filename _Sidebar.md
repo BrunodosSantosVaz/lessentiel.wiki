@@ -29,3 +29,6 @@
 
 - [[Análise da barra adaptativa|Barra-adaptativa-UI-UX]]
 - [[RN-0005 — Barra adaptativa|RN-0005-Barra-adaptativa]]
+
+- [[Leitura local, fontes e acabamento|Leitura-local-e-acabamento]]
+- [[ADR-0005|docs-decisoes-ADR-0005-leitura-local]]

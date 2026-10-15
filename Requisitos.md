@@ -51,3 +51,6 @@ A #32 complementa a evidência RN-0002 em quatro cenários de `tests/regression/
 ## Barra adaptativa — #34
 
 A revisão solicitada pelo dono substitui a quebra da toolbar em várias linhas por uma única linha, com controles visuais e redução progressiva. Temas circulares, Aa com família real, alinhamento por ícones (incluindo direita), Tamanho com valor junto do rótulo, largura exclusivamente percentual e ícones play/imprimir/fechar. Controles recolhidos ficam em listas nomeadas e no painel Mais opções. Veja [[Barra-adaptativa-UI-UX]], [[RN-0005-Barra-adaptativa]] e [[docs-decisoes-ADR-0004-barra-adaptativa]]. Alvos44px, tokens e fundos dos temas preservados; ícones são SVGs locais e estados têm identificação acessível.
+
+## Complemento solicitado na #36
+RF-0002 inclui detecção de HTML/PDF locais com consentimento de acesso no navegador e preferência de automação. Conservar limites e processamento local; não baixar source remoto no leitor PDF. Fontes devem ser comprovadas pela renderização real. Exibir More/Mais apenas após medir que a barra completa não cabe; usar rolagem nativa do artigo e restauração ao fechar. [[Leitura-local-e-acabamento]].

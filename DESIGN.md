@@ -142,3 +142,9 @@ Referência privada utilizada somente para observar estilos; nenhum texto ou dad
 ## Barra adaptativa — #34
 
 A revisão solicitada pelo dono substitui a quebra da toolbar em várias linhas por uma única linha, com controles visuais e redução progressiva. Temas circulares, Aa com família real, alinhamento por ícones (incluindo direita), Tamanho com valor junto do rótulo, largura exclusivamente percentual e ícones play/imprimir/fechar. Controles recolhidos ficam em listas nomeadas e no painel Mais opções. Veja [[Barra-adaptativa-UI-UX]], [[RN-0005-Barra-adaptativa]] e [[docs-decisoes-ADR-0004-barra-adaptativa]]. Alvos44px, tokens e fundos dos temas preservados; ícones são SVGs locais e estados têm identificação acessível.
+
+## Acabamento solicitado — #36
+
+Esta revisão substitui os detalhes anteriores da #34 onde houver conflito. Mais só aparece quando os controles normais não cabem. Metadados saem da barra e ficam acima do artigo. Temas Sépia #FAF7F0 / #342D22 e Escuro #292A2D / #D4D4D4; sombras de seleção rentes (0 0 0 1px com 24% da cor do texto e 0 1px 4px #00000014), sem anel afastado, com foco de teclado preservado. Fontes Aa usam os arquivos reais registrados no documento. Leitura usa scroll nativo e restauração da origem.
+
+Popup/preferências compartilham entrypoints/ui.css: superfície #FFFFFF, canvas #F7F8F6, texto #222222, auxiliar #62686A, divisor #E3E6E2, ação #075E54 e foco #174EA6; tema de interface escuro com superfície #292A2D, canvas #202124, texto #E3E5E7, auxiliar #B5BABD, divisor #42464A, ação #8FD4C5 e texto da ação #14352E. Controles com raio 10 px, campos 8 px e cartões 16 px; alvos de 44 px, grid de cartões em duas colunas e uma coluna até 640 px. Essa mudança de design foi pedida pelo dono. [[Leitura-local-e-acabamento]] e [[docs-decisoes-ADR-0005-leitura-local]].

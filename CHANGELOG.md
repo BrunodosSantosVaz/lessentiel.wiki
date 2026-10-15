@@ -31,3 +31,6 @@ Correção #26 integrada pelo PR #28. A primeira release permanece pendente de h
 - Complemento #32: barra com direção visual da referência, índice em coluna lateral e painel móvel, alinhamento centralizado e largura total persistidos; Georgia do sistema como fonte inicial.
 
 - Barra em uma linha com redução progressiva, temas circulares, prévias Aa e alinhamento por ícones/listas; largura apenas percentual, menu de ajustes, play/pausa e impressão local do artigo (#34, ainda em validação).
+
+## 0.1.0 experimental — complemento #36
+Corrigidos fontes reais/Aa, recolhimento prematuro e rolagem concorrente. Sépia/Escuro suaves e seleção com sombra. Ativação automática de HTML/PDF locais com acesso do navegador, retorno ao PDF original e controle de automação. Popup e Preferências refeitos, sem Abrir PDF no menu. Sem release de produção.

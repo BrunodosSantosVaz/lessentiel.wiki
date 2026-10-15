@@ -18,3 +18,6 @@ Preferências e domínios podem revelar hábitos de leitura a quem tiver acesso 
 A #32 acrescenta `alignment: center` e `widthMode: full/custom` à preferência local existente. A largura numérica legada é preservada; sem `widthMode`, é tratada como personalizada. O estado aberto/fechado do índice é transitório e não é armazenado.
 
 A #34 usa widthPercent30–100 como largura canônica e inclui alinhamento right. Os campos antigos de largura são lidos para migração; listas abertas e distribuição dos controles são transitórias. Impressão prepara conteúdo local para o diálogo nativo e restaura o display original do body; a extensão não transmite o documento.
+
+## Complemento #36
+`automaticLocalFiles`: booleano em storage.local, ligado por padrão nos builds habilitados; muda em Preferências e some ao remover a extensão. `pdf-return-<tabId>`: URL do PDF de origem somente em storage.session, usada para retorno sem ciclo; consumida no retorno ou removida ao fechar a aba/encerrar sessão. A URL source aparece na aba local do leitor e pode integrar o histórico local do navegador; limpar o histórico para removê-la. Texto/bytes do documento continuam transitórios e não são gravados nesses registros. Acesso file:// é controlado pelo navegador, revogável nos detalhes da extensão. Fontes binárias são recursos públicos do pacote; FontFaces temporários são removidos ao fechar.

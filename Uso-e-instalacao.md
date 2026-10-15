@@ -12,7 +12,7 @@ O perfil normal (`npm run package`) mantém o leitor desligado enquanto aguarda 
 
 ## Páginas web
 
-Use o botão da extensão, o atalho `Alt+Shift+R` ou o menu de contexto para abrir o artigo. A extensão pede acesso à página ativa quando necessário. Para ativação automática, abra **Preferências**, informe um endereço como `https://exemplo.com/*` e conceda a permissão específica apresentada pelo navegador. Remova o site nas mesmas preferências para revogar o acesso.
+Use o botão da extensão, o atalho `Alt+Shift+R` ou o menu de contexto para abrir o artigo. A extensão pede acesso à página ativa quando necessário. Para ativação automática, abra **Preferências**, informe um endereço como `https://exemplo.com` e conceda a permissão específica apresentada pelo navegador. Remova o site nas mesmas preferências para revogar o acesso.
 
 O extrator inclui texto já carregado em Shadow DOM aberto, como o componente de artigo observado no MSN. Componentes fechados, conteúdo ainda não carregado e páginas internas do navegador podem não ser lidos. Fragmentos compostos apenas de pontuação ou controles não são exibidos como artigo. Se necessário, aguarde a página carregar e tente novamente. O texto permanece local; a extensão não consulta APIs para buscar a matéria por fora da página.
 
@@ -24,7 +24,7 @@ Use **Alinhamento do texto → Centralizado** para centralizar o texto. Para ocu
 
 ## PDFs locais
 
-Abra **PDF local** no menu da extensão e selecione um arquivo de até 100 MiB e 1.000 páginas. O texto selecionável é extraído no dispositivo. PDFs digitalizados sem camada de texto são identificados; o MVP não inclui OCR.
+Abra o PDF diretamente em uma aba do navegador após liberar o acesso local nos detalhes da extensão. Com a automação local ligada, arquivos de caminho terminado em .pdf entram no leitor, limitados a 100 MiB e 1.000 páginas. O texto selecionável é extraído no dispositivo. PDFs digitalizados sem camada de texto são identificados; o MVP não inclui OCR.
 
 ## Idioma e privacidade
 
@@ -34,13 +34,12 @@ Selecione português do Brasil, inglês ou espanhol em **Preferências** e salve
 
 Capturas feitas no Edge do Windows, em perfil isolado e com texto fictício. Não contêm a referência privada fornecida pelo dono.
 
-![Tema claro](assets/reader-desktop.png)
+![Tema claro](assets/refined-1920.png)
 
-![Tema escuro](assets/reader-dark.png)
+![Tema escuro](assets/refined-dark.png)
 
-![Leitor em 360 px](assets/reader-mobile.png)
+![Leitor em 360 px](assets/refined-360.png)
 
-![Índice lateral, texto centralizado e largura total no Edge](assets/reader-sidebar.png)
 
 ## Barra em uma linha — #34
 
@@ -49,3 +48,6 @@ Capturas feitas no Edge do Windows, em perfil isolado e com texto fictício. Nã
 Largura usa apenas porcentagem. O botão de três pontos abre Mais opções: nele ficam os controles que não couberam, incluindo largura, entrelinha e rolagem/velocidade quando recolhidos. Ao ampliar a janela eles voltam automaticamente à linha quando há espaço. Imprimir pode estar na linha ou nesse painel; Fechar permanece no final. No formato compacto, os seletores abrem listas nomeadas.
 
 Escape recolhe a lista/painel antes de fechar o índice ou o leitor. Enter e Espaço acionam botões; sliders mantêm suas teclas nativas. Imprimir usa o diálogo do navegador e prepara somente o artigo. Consulte [[Barra-adaptativa-UI-UX]].
+
+## Documentos locais e menu atualizado — #36
+No Edge, abra edge://extensions, entre nos detalhes do Leitor Limpo e ative **Permitir acesso a URLs de arquivo**. Em Preferências, mantenha **Abrir arquivos locais automaticamente** ligado. Reabra/recarregue o HTML ou PDF local: o leitor entra automaticamente; ao fechar um PDF, volta ao original. Se desligar a automação, use o botão de leitura ou o atalho Alt+Shift+R na aba do arquivo. O popup agora oferece leitura e Preferências, sem Abrir PDF. O controle local e o estado de acesso ficam no cartão Documentos locais. PDFs digitalizados precisam de OCR; não há OCR neste produto.

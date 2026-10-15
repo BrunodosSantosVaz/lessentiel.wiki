@@ -10,7 +10,7 @@ HTML de páginas e arquivos PDF podem ser hostis. O produto deve sanitizar a sa�
 
 ## Permissões
 
-A leitura por ação explícita usa `activeTab` e injeção sob demanda. Ativação automática requer permissão de host opcional, específica e removível.
+A leitura por ação explícita usa `activeTab` e injeção sob demanda. Ativação automática em sites requer permissão de host opcional, específica e removível. Arquivos locais usam o acesso file:// separado, controlado pelo navegador e pela preferência de automação local.
 
 ## Extração de componentes — #26
 
@@ -25,3 +25,6 @@ A threat model e o nível ASVS L2 foram definidos na Fundação. As medidas ser�
 Metadados editoriais são copiados apenas como elementos `meta` inertes; nenhum `http-equiv` é mantido. JSON-LD é preservado como dado em até dez blocos limitados a 100.000 caracteres, dentro do orçamento global, e interpretado pelo Readability sem execução. Nenhum script da origem é inserido no painel.
 
 O [[inventário de dados|Inventario-de-dados]] relaciona texto transitório, preferências, domínios e permissões locais, com retenção e exclusão. A suíte de nove aceites e vinte e uma regressões após #34 passou; isso não equivale a uma auditoria ASVS completa nem substitui a homologação humana pendente.
+
+## Acesso local — #36
+Builds habilitados acrescentam apenas file:///* aos hosts obrigatórios; nenhum acesso HTTP global é adicionado ao pacote distribuído. O Edge exige o opt-in de URLs de arquivo; o usuário pode revogar e desligar a automação nas Preferências. PDF source rejeita HTTP/HTTPS antes de qualquer fetch. Streaming é limitado a 100 MB; parser a 1000 páginas; saída vira nós de texto. Marca de retorno por aba usa storage.session e não inclui o conteúdo. STRIDE: origem validada contra elevação de acesso; XSS segue sanitização; limites mitigam DoS; documentos não são transmitidos. Caminho local pode aparecer no histórico do próprio navegador. [[Inventario-de-dados]].

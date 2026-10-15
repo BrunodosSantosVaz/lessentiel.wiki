@@ -77,3 +77,6 @@ RN-0002: barra com grupos horizontais e paleta neutra, Georgia do sistema como p
 ## Barra adaptativa — #34
 
 A revisão solicitada pelo dono substitui a quebra da toolbar em várias linhas por uma única linha, com controles visuais e redução progressiva. Temas circulares, Aa com família real, alinhamento por ícones (incluindo direita), Tamanho com valor junto do rótulo, largura exclusivamente percentual e ícones play/imprimir/fechar. Controles recolhidos ficam em listas nomeadas e no painel Mais opções. Veja [[Barra-adaptativa-UI-UX]], [[RN-0005-Barra-adaptativa]] e [[docs-decisoes-ADR-0004-barra-adaptativa]]. Alvos44px, tokens e fundos dos temas preservados; ícones são SVGs locais e estados têm identificação acessível.
+
+## RF-0002 — complemento #36
+Barra completa antes do recolhimento, Mais condicional, fontes e Aa renderizados pelos arquivos reais, temas suaves e seleção com sombra. Rolagem nativa com restauração de estilos e posição. HTML/PDF locais entram automaticamente após o acesso file:// ser liberado no navegador, com opção de desligar. PDF retorna ao original sem ciclo. Popup e Preferências redesenhados, sem entrada PDF. [[Leitura-local-e-acabamento]]; ADR-0005; RN-0001 a RN-0005.
