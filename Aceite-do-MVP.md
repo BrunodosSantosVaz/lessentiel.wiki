@@ -64,3 +64,9 @@ A interface das preferências inicia em pt-BR e permite escolher en/es, conforme
 ## Reteste e complemento de layout #32
 
 O dono confirmou a extração e reprovou o conjunto visual no novo reteste. A #32 corrige a organização da barra e do índice, acrescenta Centralizado e remove o teto de pixels no modo 100%. Quatro testes foram escritos antes da correção e falharam no código anterior; depois passaram os nove aceites originais e treze regressões (22 cenários). Testes anteriores preservados. Isso não é homologação humana do visual ou publicação. Evidência em [[docs-decisoes-ADR-0003-layout-leitura]].
+
+## Complemento #34 e autorização dos testes
+
+Nova interface cobre RN-0002 e RN-0005. Os nove critérios CA-01 a CA-09 permanecem; a alteração autorizada adapta a navegação aos botões Aa, ícones, listas e painel Mais. Sete cenários novos de #34, somados às treze regressões anteriores, verificam uma linha, expansão, estados, porcentagem, menu móvel, impressão, migração e foco. Rodadas devem ser sequenciais; não se declara cobertura unitária inexistente. Aceite visual e publicação ainda pendentes.
+
+Validação oficial da #34: `npm run test:acceptance` aprovou os nove critérios CA-01 a CA-09 e as vinte regressões, incluindo os sete cenários de barra adaptativa, no código `2f22d8d`. As mudanças nos seletores de aceite foram autorizadas pelo dono: “pode arrumar os testes para as novas situações”. Não houve cenário pulado, limite ampliado ou asserção funcional removida.

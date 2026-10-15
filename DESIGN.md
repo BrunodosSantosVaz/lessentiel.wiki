@@ -138,3 +138,7 @@ O dono confirmou que o texto abriu, mas reiterou a identidade visual do modelo, 
 - Preservados 44 px de alvo, raio de 14 px e os fundos dos temas vinculados aos aceites existentes. A referência usa raio de 6 px e alvos menores; não se declara cópia pixel a pixel. Nenhum teste de aceite existente foi alterado para acomodar a revisão.
 
 Referência privada utilizada somente para observar estilos; nenhum texto ou dado do arquivo foi copiado. Consulte [[docs-decisoes-ADR-0003-layout-leitura]].
+
+## Barra adaptativa — #34
+
+A revisão solicitada pelo dono substitui a quebra da toolbar em várias linhas por uma única linha, com controles visuais e redução progressiva. Temas circulares, Aa com família real, alinhamento por ícones (incluindo direita), Tamanho com valor junto do rótulo, largura exclusivamente percentual e ícones play/imprimir/fechar. Controles recolhidos ficam em listas nomeadas e no painel Mais opções. Veja [[Barra-adaptativa-UI-UX]], [[RN-0005-Barra-adaptativa]] e [[docs-decisoes-ADR-0004-barra-adaptativa]]. Alvos44px, tokens e fundos dos temas preservados; ícones são SVGs locais e estados têm identificação acessível.

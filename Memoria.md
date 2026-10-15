@@ -31,3 +31,7 @@
 ## Reteste #32
 
 O dono confirmou texto, mas não aprovou visual; #26 continua bloqueando publicação. Correção complementar #32: não recolocar o índice dentro do header, não limitar `full` a 1000px e preservar `center` ao carregar preferências. Modelo privado usado apenas para direção visual. CA-03 exige raio14px e consulta botão Índice por nome parcial; o botão secundário se chama Recolher navegação para evitar ambiguidade, sem alterar teste protegido. Georgia é fonte nativa opcional com fallback; fontes WOFF2 continuam incluídas.
+
+## Barra adaptativa #34
+
+O dono autorizou explicitamente adaptar os aceites: “pode arrumar os testes para as novas situações”. Antes disso a proposta foi validada fora de tests/aceite. Preservar os nove critérios e não confundir adaptação de seletores com retirada de cobertura. Não rodar dois Playwright gravando no mesmo outputDir; houve colisão de artefatos numa rodada local e a validação foi repetida sequencialmente. A barra mede espaço real, mantém os nós e move ajustes para Mais; não recolocar wrap. O modo percentual migra valores antigos. Impressão oculta temporariamente o body original e restaura valor/prioridade de display, sem depender de CSS global da origem.

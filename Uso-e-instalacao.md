@@ -41,3 +41,11 @@ Capturas feitas no Edge do Windows, em perfil isolado e com texto fictício. Nã
 ![Leitor em 360 px](assets/reader-mobile.png)
 
 ![Índice lateral, texto centralizado e largura total no Edge](assets/reader-sidebar.png)
+
+## Barra em uma linha — #34
+
+Índice é o primeiro ícone. Escolha um círculo para mudar de tema; a seta ao lado abre a lista com nomes. Cada Aa aplica a fonte que representa; mouse e foco mostram seu nome. Use os ícones de alinhamento ou a respectiva lista. Tamanho mostra o valor antes dos botões A−/A+.
+
+Largura usa apenas porcentagem. O botão de três pontos abre Mais opções: nele ficam os controles que não couberam, incluindo largura, entrelinha e rolagem/velocidade quando recolhidos. Ao ampliar a janela eles voltam automaticamente à linha quando há espaço. Imprimir pode estar na linha ou nesse painel; Fechar permanece no final. No formato compacto, os seletores abrem listas nomeadas.
+
+Escape recolhe a lista/painel antes de fechar o índice ou o leitor. Enter e Espaço acionam botões; sliders mantêm suas teclas nativas. Imprimir usa o diálogo do navegador e prepara somente o artigo. Consulte [[Barra-adaptativa-UI-UX]].

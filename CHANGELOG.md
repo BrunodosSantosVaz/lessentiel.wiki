@@ -29,3 +29,5 @@ A primeira release ainda não foi publicada. A suíte de aceite passou em Chromi
 Correção #26 integrada pelo PR #28. A primeira release permanece pendente de homologação e dos portões de entrega.
 
 - Complemento #32: barra com direção visual da referência, índice em coluna lateral e painel móvel, alinhamento centralizado e largura total persistidos; Georgia do sistema como fonte inicial.
+
+- Barra em uma linha com redução progressiva, temas circulares, prévias Aa e alinhamento por ícones/listas; largura apenas percentual, menu de ajustes, play/pausa e impressão local do artigo (#34, ainda em validação).

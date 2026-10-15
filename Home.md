@@ -6,7 +6,9 @@ Extensão Chromium para leitura local e acessível de páginas web e PDFs com te
 - [[Requisitos|Requisitos]] · [[Funcionalidades|Funcionalidades]] · [[Uso e instalação|Uso-e-instalacao]]
 - [[Referências|Referencias]] · [[Segurança e privacidade|Seguranca-e-privacidade]] · [[Operação|Operacao]] · [[Histórico|Historico]]
 
-**Estado documentado:** versão interna 0.1.0, código `30a5f0e` da correção #32, em 15/10/2026. Os PRs #22–#25 entregaram o MVP e o PR #28 corrigiu a leitura em componentes e a barra após teste do dono; o PR #31 completou o tema Auto. O complemento #32 passou em nove aceites e treze regressões de Chromium; o Edge 155 foi conferido em perfil isolado. O ZIP experimental está disponível por compilação local; a primeira release e a homologação da candidata ainda estão pendentes. Não há publicação em lojas.
+**Estado documentado:** versão interna 0.1.0, código `2f22d8d` da tarefa #34, em 15/10/2026. O MVP e as correções anteriores estão na develop. A barra adaptativa passou em nove cenários de aceite e vinte regressões de Chromium; o Edge 155 foi conferido em perfil isolado. O ZIP experimental está disponível por compilação local; a primeira release e a homologação visual ainda estão pendentes. Não há publicação em lojas.
+
+[[Análise de UI/UX e capturas da barra adaptativa|Barra-adaptativa-UI-UX]] · [[Regra da barra e impressão|RN-0005-Barra-adaptativa]]
 
 ## Guias de uso
 
@@ -21,4 +23,4 @@ Extensão Chromium para leitura local e acessível de páginas web e PDFs com te
 
 O pacote experimental corrigido aguarda novo teste do dono no Edge. [[Correção e evidências|Correcao-26]] · [[Decisão da correção|docs-decisoes-ADR-0002-leitura-componentes]].
 
-![Leitor no Edge com texto fictício — pacote experimental](assets/reader-desktop.png)
+![Leitor no Edge com texto fictício — pacote experimental](assets/toolbar-1920.png)

@@ -37,3 +37,7 @@ Se houver comportamento inesperado, desative a extensão e remova seus sites aut
 ## Reteste do layout #32
 
 Em perfil isolado, conferir barra clara/escura com Georgia, abrir Índice e confirmar coluna à esquerda sem alterar a altura do cabeçalho. Selecionar Centralizado, levar largura a 100%, redimensionar/reabrir e conferir persistência. Em 360 px, conferir ausência de rolagem horizontal, painel dentro da janela e Escape recolhendo o índice antes de fechar o leitor. O relato do dono confirmou a extração, mas ainda não homologou o novo layout.
+
+## Conferência da barra adaptativa #34
+
+Validar1920/1440/1280/1024/768/360px e retorno à largura inicial: uma linha, nenhum controle perdido e nenhum scroll horizontal. Conferir mouse, Enter/Espaço, Escape, foco ao recolher, preferências antigas, valores percentuais e impressão sem elementos da origem. O runner passa a ter vinte regressões; os nove aceites foram adaptados com autorização explícita do dono. Não distribuir o build de testes; gerar package:test e inspecionar o ZIP real.

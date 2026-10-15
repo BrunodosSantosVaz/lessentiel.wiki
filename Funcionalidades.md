@@ -73,3 +73,7 @@ RN-0002: a opção Auto acompanha o modo claro/escuro do dispositivo usando o me
 ## Layout após reteste — #32
 
 RN-0002: barra com grupos horizontais e paleta neutra, Georgia do sistema como padrão, índice em coluna lateral/painel recolhível, alinhamento `center` e largura `full` persistidos. `tests/regression/layout.spec.ts` verifica aparência estrutural, navegação/rolagem lateral, persistência em 1920 px e teclado em 360 px. A semelhança visual ainda depende de aceite do dono.
+
+## Barra adaptativa — #34
+
+A revisão solicitada pelo dono substitui a quebra da toolbar em várias linhas por uma única linha, com controles visuais e redução progressiva. Temas circulares, Aa com família real, alinhamento por ícones (incluindo direita), Tamanho com valor junto do rótulo, largura exclusivamente percentual e ícones play/imprimir/fechar. Controles recolhidos ficam em listas nomeadas e no painel Mais opções. Veja [[Barra-adaptativa-UI-UX]], [[RN-0005-Barra-adaptativa]] e [[docs-decisoes-ADR-0004-barra-adaptativa]]. Alvos44px, tokens e fundos dos temas preservados; ícones são SVGs locais e estados têm identificação acessível.

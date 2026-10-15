@@ -47,3 +47,7 @@ O protótipo F3 apresenta os fluxos principais da experiência. Ele é uma refer
 A opção Auto de RN-0002 é verificada pelo cenário #30 em tests/regression/reader.spec.ts: sistema claro/escuro, persistência e prioridade da escolha manual.
 
 A #32 complementa a evidência RN-0002 em quatro cenários de `tests/regression/layout.spec.ts`: grupos horizontais, índice lateral, centralização/largura total persistidas e recolhimento do painel por teclado.
+
+## Barra adaptativa — #34
+
+A revisão solicitada pelo dono substitui a quebra da toolbar em várias linhas por uma única linha, com controles visuais e redução progressiva. Temas circulares, Aa com família real, alinhamento por ícones (incluindo direita), Tamanho com valor junto do rótulo, largura exclusivamente percentual e ícones play/imprimir/fechar. Controles recolhidos ficam em listas nomeadas e no painel Mais opções. Veja [[Barra-adaptativa-UI-UX]], [[RN-0005-Barra-adaptativa]] e [[docs-decisoes-ADR-0004-barra-adaptativa]]. Alvos44px, tokens e fundos dos temas preservados; ícones são SVGs locais e estados têm identificação acessível.

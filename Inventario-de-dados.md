@@ -16,3 +16,5 @@ O conteúdo pode incluir dados pessoais ou sensíveis; o projeto adota ASVS L2. 
 Preferências e domínios podem revelar hábitos de leitura a quem tiver acesso ao perfil do navegador. Proteja o perfil e o dispositivo. Não há exportação ou backup de preferências implementado, nem promessa de limpeza imediata da memória gerenciada pelo navegador. Consulte [[Seguranca-e-privacidade]] e [[Operacao]].
 
 A #32 acrescenta `alignment: center` e `widthMode: full/custom` à preferência local existente. A largura numérica legada é preservada; sem `widthMode`, é tratada como personalizada. O estado aberto/fechado do índice é transitório e não é armazenado.
+
+A #34 usa widthPercent30–100 como largura canônica e inclui alinhamento right. Os campos antigos de largura são lidos para migração; listas abertas e distribuição dos controles são transitórias. Impressão prepara conteúdo local para o diálogo nativo e restaura o display original do body; a extensão não transmite o documento.

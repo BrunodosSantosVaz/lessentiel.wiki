@@ -26,3 +26,6 @@
   * [Changelog](CHANGELOG)
 
 - [[Decisão de layout|docs-decisoes-ADR-0003-layout-leitura]]
+
+- [[Análise da barra adaptativa|Barra-adaptativa-UI-UX]]
+- [[RN-0005 — Barra adaptativa|RN-0005-Barra-adaptativa]]
