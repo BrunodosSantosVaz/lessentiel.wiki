@@ -1,0 +1,16 @@
+# Inventário de dados
+
+Inventário técnico do MVP, derivado dos usos de `chrome.storage.local`, da extração web e do seletor de PDF. Não há operador de backend recebendo o conteúdo nem cadastro no produto.
+
+| Dado | Finalidade | Onde e por quanto tempo | Exclusão |
+| --- | --- | --- | --- |
+| HTML e texto do artigo | Extrair e apresentar a leitura solicitada | Memória da aba, durante sua vida; o painel é removido ao fechar | Fechar leitor e aba; sem gravação em storage pela extensão |
+| Arquivo PDF e texto extraído | Ler o documento escolhido | Memória da página PDF/worker, durante sua vida | Fechar a aba PDF; não há upload nem biblioteca persistida de documentos |
+| Nome do PDF | Título da leitura | Memória da página PDF | Fechar a aba PDF |
+| Preferências de leitura e idioma (`readerPreferences`) | Personalizar a apresentação | `chrome.storage.local`, até alteração ou remoção da extensão | Alterar nas preferências ou desinstalar a extensão |
+| Padrões de sites (`automaticSites`) | Ativação nos sites escolhidos | `chrome.storage.local`, até remoção do site ou da extensão | Remover em Preferências; a ação também revoga a permissão correspondente |
+| Permissão opcional de origem | Autorizar a injeção automática | Gerida pelo navegador, enquanto concedida | Remover o site em Preferências ou revogar no navegador |
+
+O conteúdo pode incluir dados pessoais ou sensíveis; o projeto adota ASVS L2. O tratamento local acontece por ação da pessoa (abertura de página/PDF ou concessão opcional por site). Não se presume consentimento para transmissão, publicidade, analytics ou sincronização: não existem no MVP. Qualquer coleta futura exige uma decisão específica antes da implementação.
+
+Preferências e domínios podem revelar hábitos de leitura a quem tiver acesso ao perfil do navegador. Proteja o perfil e o dispositivo. Não há exportação ou backup de preferências implementado, nem promessa de limpeza imediata da memória gerenciada pelo navegador. Consulte [[Seguranca-e-privacidade]] e [[Operacao]].

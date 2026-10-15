@@ -1,0 +1,21 @@
+# Changelog
+
+Mudanças relevantes do Leitor Limpo. Versões seguem SemVer; esta página usa as categorias Keep a Changelog.
+
+## [Não lançado]
+
+### Adicionado
+
+- Leitura local de artigos com extração Readability e sanitização DOMPurify, ativada pelo popup, atalho ou menu de contexto.
+- Temas branco, sépia, escuro, preto e automático; fontes Literata, Atkinson Hyperlegible Next e Lexend incluídas no pacote.
+- Ajustes locais de tamanho, largura, entrelinha e alinhamento; índice, progresso, estimativa de tempo e rolagem automática com respeito a movimento reduzido.
+- Abertura local de PDFs com texto selecionável; mensagens para PDFs digitalizados, inválidos ou acima dos limites.
+- Preferências e sites automáticos neste dispositivo, com permissões opcionais específicas e removíveis.
+- Interface em português do Brasil, inglês e espanhol; ZIP experimental universal para instalação manual em Chromium.
+
+### Segurança
+
+- Processamento de textos sem backend, conta ou telemetria; fontes e worker PDF.js locais.
+- Build experimental separado do adaptador de testes e de suas permissões sintéticas; recurso normal ainda desligado enquanto aguarda homologação.
+
+A primeira release ainda não foi publicada. A suíte de aceite passou em Chromium; as limitações da evidência e o roteiro da candidata estão em [[Aceite-do-MVP]].

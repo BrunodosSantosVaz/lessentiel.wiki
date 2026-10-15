@@ -13,4 +13,9 @@
   * [Operação](Operacao)
 * Referência
   * [Referências](Referencias)
+  * [Critérios e evidências](Aceite-do-MVP)
+  * [Inventário de dados](Inventario-de-dados)
+  * [Glossário](Glossario)
+  * [Memória](Memoria)
+  * [Changelog](CHANGELOG)
   * [Histórico](Historico)
