@@ -113,7 +113,7 @@ A referência contém informação de terceiros e foi usada somente para direç�
 
 ## Tema automático — #30
 
-A opção **Auto** completa o tema automático previsto no escopo aprovado do épico #15. Seu nome acessível e dica são “Tema Automático” em pt-BR; o texto visual curto mantém a barra compacta. Quando selecionada, resolve branco ou escuro conforme `prefers-color-scheme` e acompanha mudanças em tempo real. O estado selecionado continua em Auto, sem transformar a preferência salva em um tema manual.
+A opção **Auto** completa o tema automático previsto no escopo aprovado do épico #15. Seu nome acessível é “Tema Automático” e a dica é “Automático” em pt-BR; o texto visual curto mantém a barra compacta. Quando selecionada, resolve branco ou escuro conforme `prefers-color-scheme` e acompanha mudanças em tempo real. O estado selecionado continua em Auto, sem transformar a preferência salva em um tema manual.
 
 Os quatro temas manuais e o padrão inicial branco permanecem. Uma escolha manual prevalece sobre o sistema. Em 360 px, os botões de tema usam o token de 8 px no espaço horizontal, preservando alvos de 44 px e ausência de rolagem horizontal. O listener de tema do sistema é removido ao fechar o leitor.
 
