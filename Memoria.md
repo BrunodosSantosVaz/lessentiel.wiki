@@ -10,3 +10,5 @@
 - O contrato mantém a flag sob decisão do dono, e a primeira release está bloqueada pela #26 até novo teste no Edge. Não inventar homologação nem encerrar o bloqueio só porque o Chromium automatizado passou.
 
 - A primeira tentativa de PR #27 foi reprovada: a CI só aceita caminhos de teste no primeiro commit e a revisão achou perda de metadados do head. O histórico anterior foi preservado; na branch substituta, `512aed2` é somente testes e `f8b588a` contém a correção/configuração. Preservar title/author/JSON-LD inertes ao mudar a extração.
+
+- A #30 completa Auto, previsto no escopo do épico. Preferência local salva `auto`; a cor resolvida acompanha o sistema só nesse modo. Não sobrescrever a escolha por light/dark ao mudar o sistema. Remover o listener ao fechar. O teste específico está no runner de regressão, fora de tests/aceite.

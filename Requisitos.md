@@ -45,3 +45,5 @@ A correção #26 mantém as regras vigentes e amplia a implementação e os test
 situacao: planejada
 
 O protótipo F3 apresenta os fluxos principais da experiência. Ele é uma referência de interação e design, não uma implementação das funções do MVP.
+
+A opção Auto de RN-0002 é verificada pelo cenário #30 em tests/regression/reader.spec.ts: sistema claro/escuro, persistência e prioridade da escolha manual.
