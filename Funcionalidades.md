@@ -41,16 +41,16 @@ Permitir ler páginas longas e PDFs sem decoração, com apresentação ajustáv
 Pessoa leitora numa aba comum de navegador Chromium.
 
 ### Pré-condições
-Uma página HTTP ou HTTPS está aberta para leitura web. Para PDFs, a pessoa seleciona um arquivo local de até 100 MB.
+Uma página HTTP ou HTTPS está aberta para leitura web. Para PDFs, a pessoa seleciona um arquivo local de até 100 MB e 1.000 páginas.
 
 ### Fluxo principal
-O service worker injeta sob demanda o script local, extrai e sanitiza o artigo ou abre PDF.js localmente para extrair texto, e apresenta controles no painel isolado. Tema, fonte, tamanho, largura, entrelinha, alinhamento, índice, progresso, tempo, velocidade e idioma são configuráveis.
+O service worker injeta sob demanda o script local, extrai e sanitiza o artigo ou abre PDF.js localmente para extrair texto, e apresenta controles no painel isolado. PDFs selecionáveis usam o mesmo painel e os mesmos controles. Tema, fonte, tamanho, largura, entrelinha, alinhamento, índice, progresso, tempo, velocidade e idioma são configuráveis.
 
 ### Validações
 CA-01 a CA-05 verificam a leitura web, segurança e controles. CA-06 valida PDF com e sem camada de texto, CA-07 valida concessão/removal de permissão específica e CA-08/09 validam idiomas, armazenamento local e ausência de rede.
 
 ### Alternativas e erros
-Página sem artigo legível mostra mensagem temporária. PDF sem camada de texto informa que OCR não está disponível; arquivo maior que 100 MB é recusado.
+Página sem artigo legível mostra mensagem temporária no idioma escolhido. PDF sem camada de texto informa que OCR não está disponível; arquivos maiores que 100 MB ou 1.000 páginas são recusados.
 
 ### Permissões
 A ativação manual usa `activeTab` e `scripting`. Ativação automática pede uma permissão opcional para a origem escolhida, verifica a autorização antes da injeção e permite removê-la. O manifesto não concede hosts por padrão.
