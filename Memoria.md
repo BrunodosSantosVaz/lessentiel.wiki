@@ -35,3 +35,5 @@ O dono confirmou texto, mas não aprovou visual; #26 continua bloqueando publica
 ## Barra adaptativa #34
 
 O dono autorizou explicitamente adaptar os aceites: “pode arrumar os testes para as novas situações”. Antes disso a proposta foi validada fora de tests/aceite. Preservar os nove critérios e não confundir adaptação de seletores com retirada de cobertura. Não rodar dois Playwright gravando no mesmo outputDir; houve colisão de artefatos numa rodada local e a validação foi repetida sequencialmente. A barra mede espaço real, mantém os nós e move ajustes para Mais; não recolocar wrap. O modo percentual migra valores antigos. Impressão oculta temporariamente o body original e restaura valor/prioridade de display, sem depender de CSS global da origem.
+
+Na revisão #35, restaurar tabindex=0 nos botões movidos ao painel de formulário: o roving tabindex da linha não pode ser herdado ali. O oitavo teste #34 reproduziu a falha antes da correção. ResizeObserver aplica a adaptação em rAF: a asserção de largura do teste #32 deve aguardar o recálculo com expect.poll, sem ampliar limites. RN-0005 é citada no CA-03 e nos oito regressivos específicos.

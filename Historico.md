@@ -19,4 +19,4 @@ PR #31 integra a #30: Auto acompanha o sistema, preserva preferência e não int
 
 **15/10/2026 — Reteste #32:** extração confirmada pelo dono; layout corrigido e ainda pendente de homologação humana.
 
-**15/10/2026 — Tarefa #34:** barra em uma linha, controles visuais, menus adaptativos e impressão do artigo; nove aceites e vinte regressões aprovados. Testes de aceite adaptados com autorização explícita do dono. Revisão e pacote experimental em conclusão; homologação visual humana pendente.
+**15/10/2026 — Tarefa #34:** barra em uma linha, controles visuais, menus adaptativos e impressão do artigo; nove aceites e vinte e uma regressões aprovados. Testes de aceite adaptados com autorização explícita do dono. Revisão e pacote experimental em conclusão; homologação visual humana pendente.
