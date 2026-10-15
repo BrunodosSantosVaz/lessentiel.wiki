@@ -7,7 +7,7 @@ Mudanças relevantes do Leitor Limpo. Versões seguem SemVer; esta página usa a
 ### Adicionado
 
 - Leitura local de artigos com extração Readability e sanitização DOMPurify, ativada pelo popup, atalho ou menu de contexto.
-- Temas branco, sépia, escuro, preto e automático; fontes Literata, Atkinson Hyperlegible Next e Lexend incluídas no pacote.
+- Temas branco, sépia, escuro e preto; fontes Literata, Atkinson Hyperlegible Next e Lexend incluídas no pacote.
 - Ajustes locais de tamanho, largura, entrelinha e alinhamento; índice, progresso, estimativa de tempo e rolagem automática com respeito a movimento reduzido.
 - Abertura local de PDFs com texto selecionável; mensagens para PDFs digitalizados, inválidos ou acima dos limites.
 - Preferências e sites automáticos neste dispositivo, com permissões opcionais específicas e removíveis.

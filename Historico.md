@@ -8,6 +8,7 @@
 | 2026-10-15 | Reconciliação da tarefa #17 | Escopo duplicado da #16; cancelada após conferir a suíte existente |
 | 2026-10-15 | Consolidação documental #21 | Proposta para revisão; candidata e homologação ainda pendentes |
 
+| 2026-10-15 | Correção #26 e PR #28 | Integrada em `07e79a9`, com revisão independente e CI verde; reteste do dono pendente |
+
 Mudanças por versão ficam em [[CHANGELOG]]. Evidências e limitações dos testes: [[Aceite-do-MVP]].
 
-| 2026-10-15 | Correção #26 e PR #28 | Integrada em `07e79a9`, com revisão independente e CI verde; reteste do dono pendente |

@@ -9,6 +9,6 @@
 | Ativação manual | `activateTab` | Injeção do leitor após ação explícita |
 | Permissão opcional | `browser.permissions` | Acesso a uma origem concedido pelo navegador |
 | PDF local | `pdfjs.getDocument` | Arquivo escolhido pelo seletor e interpretado no dispositivo |
-| Índice | `toc` | Navegação pelos títulos do artigo |
+| Índice | `index` | Navegação pelos títulos do artigo |
 | Flag de leitura | `leitor-avancado` / `__READER_ENABLED__` | Liberação do comportamento, resolvida na compilação |
 | Candidata | `vX.Y.Z-rc.N` | Artefato identificado para homologação antes da promoção |

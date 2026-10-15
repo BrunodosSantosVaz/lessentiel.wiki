@@ -54,3 +54,7 @@ Antes da publicação, baixar o ZIP identificado pela tag e SHA, verificar o SHA
 ## Correção após teste no Edge
 
 A primeira prova local foi reprovada pelo dono e originou a #26. O PR #28 foi revisado independentemente e mesclado em `07e79a9`, com CI verde e Wiki publicada. Oito regressões adicionais passaram para componentes, metadados, limite de caracteres e barra. O Edge 155 do Windows, em perfil isolado, abriu a matéria relatada com 15 parágrafos; PDF offline, tema e fechamento também foram conferidos no ZIP experimental. O novo teste do dono permanece pendente: não há candidata ou release de produção homologada. Consulte [[Correcao-26]].
+
+## Pendências funcionais explícitas
+
+A implementação atual oferece seleção manual de quatro temas; a opção automática prevista no escopo do épico ainda não está implementada. A suíte atual não cobre esse ponto. A interface das preferências inicia em pt-BR e permite escolher en/es; a seleção automática do idioma inicial do navegador também não está demonstrada pelos cenários. Esses pontos não devem ser apresentados como entregas comprovadas pela aprovação dos nove critérios automatizados.
