@@ -2,12 +2,20 @@
 
 ## Estado atual
 
-O protótipo F3 pode ser aberto localmente em `prototype/index.html`. Ele demonstra a interface e não lê PDFs nem extrai conteúdo de páginas.
+A extensão Leitor Limpo atende páginas web e arquivos PDF locais em navegadores baseados em Chromium. A extração e as preferências ficam no dispositivo. O MVP não usa conta, backend ou envio de conteúdo.
 
 ## Pacote de teste
 
-A Fundação prepara um ZIP universal para carregamento manual em navegador Chromium. Enquanto o pacote compilado e homologado não estiver anexado a uma release, ainda não há instalação do produto. Não carregue o protótipo como se fosse a extensão.
+O pacote universal de teste é gerado no projeto com `npm run package:test`. Extraia o ZIP em uma pasta local. No Chrome, Edge ou Brave, abra a página de extensões, ative o modo de desenvolvedor e escolha **Carregar sem compactação**, apontando para a pasta `chrome-mv3` extraída.
 
-## Instalação após a entrega do ZIP
+## Páginas web
 
-No Edge, Brave ou Chrome, abra a página de gerenciamento de extensões, ative o modo de desenvolvedor e use “Carregar sem compactação” após extrair o ZIP. A entrega final incluirá instruções específicas e limitações do navegador testado.
+Use o botão da extensão, o atalho `Alt+Shift+R` ou o menu de contexto para abrir o artigo. A extensão pede acesso à página ativa quando necessário. Para ativação automática, abra **Preferências**, informe um endereço como `https://exemplo.com/*` e conceda a permissão específica apresentada pelo navegador. Remova o site nas mesmas preferências para revogar o acesso.
+
+## PDFs locais
+
+Abra **PDF local** no menu da extensão e selecione um arquivo de até 100 MB. O texto selecionável é extraído no dispositivo. PDFs digitalizados sem camada de texto são identificados; o MVP não inclui OCR.
+
+## Idioma e privacidade
+
+Selecione português do Brasil, inglês ou espanhol em **Preferências** e salve. O idioma, os sites autorizados e os controles de leitura ficam em `chrome.storage.local` no navegador. O pacote não acessa rede para processar páginas ou arquivos.

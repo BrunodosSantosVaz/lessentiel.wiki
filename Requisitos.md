@@ -6,9 +6,9 @@ Os critérios do MVP vêm do plano aprovado e da entrevista F1. Cada regra é li
 
 O protótipo F3 demonstra localmente os fluxos de leitura. Ele não representa implementação funcional da extensão.
 
-## RF-0002 — Leitura local de páginas
+## RF-0002 — Leitura local
 
-A extensão Chromium lê uma página sob ação explícita, apresenta o artigo principal numa camada isolada e higienizada, oferece controles acessíveis de leitura e mantém conteúdo e preferências no dispositivo.
+A extensão Chromium lê páginas web por ação explícita e arquivos PDF escolhidos localmente, apresenta conteúdo higienizado num leitor acessível e mantém conteúdo, permissões opcionais, idioma e preferências no dispositivo. Não usa conta, backend nem transmite o texto lido.
 
 ## RN-0001 — Extração segura de páginas
 
@@ -24,15 +24,15 @@ Dado o leitor aberto, quando tema, família e tamanho da fonte, largura, entreli
 
 ## RN-0003 — PDF e preferências locais
 
-situacao: planejada
+situacao: implementada-em-pacote-de-teste
 
-Dado um PDF local com camada de texto, quando for aberto pelo seletor, então o PDF.js deve extrair o texto neste dispositivo. Arquivos sem texto selecionável recebem mensagem clara. A lista de sites automáticos fica exclusivamente em `chrome.storage.local`; permissões de sites são opcionais e específicas.
+Dado um PDF local com camada de texto, quando for aberto pelo seletor, então o PDF.js extrai o texto neste dispositivo. Arquivos sem texto selecionável recebem mensagem clara. A lista de sites automáticos fica exclusivamente em `chrome.storage.local`; permissões de sites são opcionais, específicas e removíveis.
 
 ## RN-0004 — Idiomas e pacote local
 
-situacao: planejada
+situacao: implementada-em-pacote-de-teste
 
-Dado o navegador em pt-BR, en ou es, quando a interface abrir, então os rótulos devem estar traduzidos. O ZIP universal deve instalar-se manualmente em Chromium e funcionar sem conta, backend ou transmissão de conteúdo.
+Dado o navegador em pt-BR, en ou es, quando a interface abrir, então os rótulos são traduzidos. O ZIP universal instala-se manualmente em Chromium e funciona sem conta, backend ou transmissão de conteúdo.
 
 ## RN-0099 — Protótipo navegável aprovado
 

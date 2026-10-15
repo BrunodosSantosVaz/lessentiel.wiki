@@ -4,7 +4,7 @@
 
 RF-0001 registra o fluxo demonstrativo. O teste de smoke verifica a navegação local do protótipo; ele não é teste de aceite do MVP.
 
-A página de protótipo permite abrir uma demonstração de leitura, recolher o índice, alternar tema e tamanho e experimentar a seleção de PDF. Esses controles demonstram a interface; o PDF ainda não é interpretado no protótipo.
+A página de protótipo demonstra o leitor, controles visuais e seleção de PDF, sem interpretar arquivos.
 
 ### Finalidade
 Demonstrar os fluxos visuais aprovados antes da implementação da extensão.
@@ -30,30 +30,30 @@ O protótipo estático não solicita permissões, não acessa rede nem salva dad
 ### Resultados
 O fluxo visual pode ser revisado sem representar uma entrega funcional do produto.
 
-## RF-0002 — Leitura local de páginas
+## RF-0002 — Leitura local
 
-A extensão Chromium ativa o leitor sob ação do usuário, extrai o artigo da aba autorizada, sanitiza a cópia e apresenta títulos, listas e tabelas em um painel isolado. Inclui tema claro/sépia, fonte, tamanho de 14–32 px, largura, entrelinha, alinhamento, índice, estimativa/progresso e rolagem automática ajustável.
+A extensão Chromium abre artigos web sob ação explícita ou, opcionalmente, em sites que a pessoa autorizou. Extrai e sanitiza o conteúdo em um painel isolado. Lê PDFs selecionados localmente, oferece controles acessíveis, índice, progresso e estimativa, rolagem automática e interface em pt-BR, en e es.
 
 ### Finalidade
-Permitir ler páginas longas sem decoração e adaptar a apresentação às preferências locais.
+Permitir ler páginas longas e PDFs sem decoração, com apresentação ajustável e conteúdo mantido no dispositivo.
 
 ### Atores
 Pessoa leitora numa aba comum de navegador Chromium.
 
 ### Pré-condições
-Uma página HTTP ou HTTPS está aberta e a pessoa aciona o popup, o atalho ou o menu de contexto.
+Uma página HTTP ou HTTPS está aberta para leitura web. Para PDFs, a pessoa seleciona um arquivo local de até 100 MB.
 
 ### Fluxo principal
-O service worker injeta sob demanda o script local, extrai e sanitiza o artigo e apresenta os controles no Shadow DOM.
+O service worker injeta sob demanda o script local, extrai e sanitiza o artigo ou abre PDF.js localmente para extrair texto, e apresenta controles no painel isolado. Tema, fonte, tamanho, largura, entrelinha, alinhamento, índice, progresso, tempo, velocidade e idioma são configuráveis.
 
 ### Validações
-CA-01 a CA-05 verificam extração, segurança, preferências locais, controles, índice, progresso e rolagem acessível.
+CA-01 a CA-05 verificam a leitura web, segurança e controles. CA-06 valida PDF com e sem camada de texto, CA-07 valida concessão/removal de permissão específica e CA-08/09 validam idiomas, armazenamento local e ausência de rede.
 
 ### Alternativas e erros
-Quando a página não contém artigo legível, o leitor mostra uma mensagem temporária e não persiste o conteúdo.
+Página sem artigo legível mostra mensagem temporária. PDF sem camada de texto informa que OCR não está disponível; arquivo maior que 100 MB é recusado.
 
 ### Permissões
-A ativação manual usa `activeTab` e `scripting`; o manifesto distribuível não pede host permission ampla.
+A ativação manual usa `activeTab` e `scripting`. Ativação automática pede uma permissão opcional para a origem escolhida, verifica a autorização antes da injeção e permite removê-la. O manifesto não concede hosts por padrão.
 
 ### Resultados
-A leitura e suas preferências ficam no dispositivo; PDFs, idiomas e ZIP final seguem na tarefa #20.
+Texto processado não é transmitido nem persistido. Preferências e lista de sites ficam em `chrome.storage.local`; o pacote universal de teste instala manualmente em navegadores Chromium.
