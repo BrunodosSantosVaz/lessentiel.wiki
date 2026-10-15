@@ -29,7 +29,7 @@ Largura usa exclusivamente 30–100%, inclusive no valor anunciado. Novos perfis
 
 Botões nativos respondem a Enter/Espaço. Setas navegam entre botões da barra; sliders preservam suas teclas nativas. Menus de escolha usam setas, Home/End e Enter/Espaço; Escape devolve o foco ao acionador. Mais opções é um painel de formulário, não um menu ARIA com sliders indevidos. Escape fecha primeiro popovers, depois índice e finalmente leitor. Ao recolher um controle que estava com foco, o foco passa para Mais opções. Os botões movidos ao painel voltam à sequência Tab; a navegação por setas da linha não os exclui do formulário. Alvos permanecem 44 px e o foco visível é preservado.
 
-As decisões usam como referência a [Toolbar Pattern do W 3C](https://www.w 3.org/WAI/ARIA/apg/patterns/toolbar/), o [exemplo de toolbar](https://www.w 3.org/WAI/ARIA/apg/patterns/toolbar/examples/toolbar/) e [Menu Button Pattern](https://www.w 3.org/WAI/ARIA/apg/patterns/menu-button/). Não se declara auditoria completa de acessibilidade.
+As decisões usam como referência a [Toolbar Pattern do W3C](https://www.w3.org/WAI/ARIA/apg/patterns/toolbar/), o [exemplo de toolbar](https://www.w3.org/WAI/ARIA/apg/patterns/toolbar/examples/toolbar/) e [Menu Button Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/). Não se declara auditoria completa de acessibilidade.
 
 ## Impressão e limites
 
