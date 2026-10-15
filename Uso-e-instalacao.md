@@ -25,3 +25,13 @@ Abra **PDF local** no menu da extensão e selecione um arquivo de até 100 MiB e
 ## Idioma e privacidade
 
 Selecione português do Brasil, inglês ou espanhol em **Preferências** e salve. O idioma, os sites autorizados e os controles de leitura ficam em `chrome.storage.local` no navegador. O pacote não acessa rede para processar páginas ou arquivos.
+
+## Barra no pacote experimental
+
+Capturas feitas no Edge do Windows, em perfil isolado e com texto fictício. Não contêm a referência privada fornecida pelo dono.
+
+![Tema claro](assets/reader-desktop.png)
+
+![Tema escuro](assets/reader-dark.png)
+
+![Leitor em 360 px](assets/reader-mobile.png)

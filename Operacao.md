@@ -19,3 +19,17 @@ PDFs acima de 100 MB são recusados; PDFs digitalizados sem camada de texto não
 O primeiro commit de teste da branch substituta, `512aed2`, contém somente testes e reproduziu a perda do texto e as barras de 235 px no desktop e 621 px em 360 px de largura. A correção passou a extrair o artigo sintético em componentes e o texto já carregado da página pública relatada. Não se usa a página externa como dependência dos testes permanentes.
 
 A compilação de teste libera hosts sintéticos e usa um adaptador de permissão: nunca distribua esse build como pacote de uso real. Gere o ZIP por `npm run package:test` e confira `host_permissions` vazio e ausência do adaptador `__mlaTestPermissions`. A homologação final depende do novo teste no Edge pelo dono, conforme [[Correcao-26]].
+
+## Release e recuperação
+
+O fluxo padrão corta uma branch `release/x.y.z` da `develop`, gera candidata `vX.Y.Z-rc.N` com checksums, SBOM e procedência, pede homologação independente dos mesmos bytes e só então promove. A Wiki precisa ter `CHANGELOG.md` lógico com a seção da versão e publicação confirmada. O `gate` e o ambiente `production` continuam obrigatórios. A janela do contrato é 12:00–21:00 UTC; ativar a flag é uma decisão do dono.
+
+O código atual resolve a flag na compilação por `MLA_FEATURE_READER`/`MLA_TEST_MODE`; alterar somente `flags.toml` não muda o ZIP. Por isso é necessário conferir se o perfil da candidata contém o comportamento que será homologado. O build de teste automático não deve ser promovido como ZIP de uso real.
+
+Para voltar um teste local, desative a extensão, extraia o ZIP anterior verificado em outra pasta e carregue essa pasta. A primeira versão não tem pacote de produção anterior para rollback. Não apague nem mova tags; uma correção publicada exige nova versão. Remover a extensão pode apagar suas preferências e sites locais.
+
+## Backup, restauração e incidentes
+
+Não há banco remoto, documentos armazenados, backup de servidor ou rotina de migração. Não há exportação/restauração de preferências implementada. O usuário mantém seus PDFs originais e pode reinstalar um ZIP verificado; as opções locais podem ser configuradas novamente. Consulte [[Inventario-de-dados]].
+
+Se houver comportamento inesperado, desative a extensão e remova seus sites automáticos/permissões. Registre versão, SHA-256 e passos com conteúdo sintético. Não publique páginas, PDFs pessoais ou segredos em issues. Use o canal privado descrito em `SECURITY.md` para vulnerabilidades. Não há segredo de execução no produto para rotacionar; credenciais de manutenção da esteira ficam no GitHub e, se comprometidas, devem ser revogadas pelo responsável.

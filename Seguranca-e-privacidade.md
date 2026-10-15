@@ -23,3 +23,5 @@ O limite é de 50.000 nós, cinco milhões de caracteres copiados e profundidade
 A threat model e o nível ASVS L2 foram definidos na Fundação. As medidas serão verificadas contra o código e pacote compilado antes de homologação. A lista de segurança permanece local no projeto e as orientações públicas não substituem uma auditoria concluída.
 
 Metadados editoriais são copiados apenas como elementos `meta` inertes; nenhum `http-equiv` é mantido. JSON-LD é preservado como dado em até dez blocos limitados a 100.000 caracteres, dentro do orçamento global, e interpretado pelo Readability sem execução. Nenhum script da origem é inserido no painel.
+
+O [[inventário de dados|Inventario-de-dados]] relaciona texto transitório, preferências, domínios e permissões locais, com retenção e exclusão. A suíte de nove aceites e oito regressões passou; isso não equivale a uma auditoria ASVS completa nem substitui a homologação humana pendente.

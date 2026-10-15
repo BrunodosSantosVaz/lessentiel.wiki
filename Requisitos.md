@@ -34,13 +34,11 @@ situacao: implementada-em-pacote-de-teste
 
 Dado o navegador em pt-BR, en ou es, quando a interface abrir, então os rótulos são traduzidos. O ZIP universal instala-se manualmente em Chromium e funciona sem conta, backend ou transmissão de conteúdo.
 
-## RN-0099 — Protótipo navegável aprovado
-
 ## Evidência adicional de RN-0001 e RN-0002
 
 A correção #26 mantém as regras vigentes e amplia a implementação e os testes: `tests/regression/reader.spec.ts` cobre a leitura de componentes abertos, fragmentos vazios, sanitização e restauração (RN-0001), além da barra compacta, estado do tema e layout em 360 px (RN-0002). Os nove cenários de aceite do épico permanecem intactos. Rastreabilidade e limites em [[Correcao-26]].
 
-## Protótipo
+## RN-0099 — Protótipo navegável aprovado
 
 situacao: planejada
 

@@ -17,3 +17,10 @@
   * [Memória](Memoria)
   * [Referências](Referencias)
   * [Histórico](Historico)
+
+* Guias e evidências
+  * [Critérios do MVP](Aceite-do-MVP)
+  * [Correção #26](Correcao-26)
+  * [Inventário de dados](Inventario-de-dados)
+  * [Glossário](Glossario)
+  * [Changelog](CHANGELOG)

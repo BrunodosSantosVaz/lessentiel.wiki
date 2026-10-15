@@ -6,6 +6,19 @@ Extensão Chromium para leitura local e acessível de páginas web e PDFs com te
 - [[Requisitos|Requisitos]] · [[Funcionalidades|Funcionalidades]] · [[Uso e instalação|Uso-e-instalacao]]
 - [[Referências|Referencias]] · [[Segurança e privacidade|Seguranca-e-privacidade]] · [[Operação|Operacao]] · [[Histórico|Historico]]
 
-**Estado:** Fundação e MVP em implementação. O protótipo F3 não é o produto instalável. O ZIP experimental será publicado para teste local após compilação e homologação; não há publicação em lojas.
+**Estado documentado:** versão interna 0.1.0, código `07e79a9` na `develop`, em 15/10/2026. Os PRs #22–#25 entregaram o MVP e o PR #28 corrigiu a leitura em componentes e a barra após teste do dono. Nove cenários de aceite e oito regressões passaram em Chromium; o Edge 155 foi conferido em perfil isolado. O ZIP experimental está disponível por compilação local; a primeira release e a homologação da candidata ainda estão pendentes. Não há publicação em lojas.
 
-O pacote experimental está em revisão após teste do dono no Edge. A [[correção #26|Correcao-26]] trata a leitura em componentes e a barra reprovada; a primeira release continua bloqueada até novo teste. [[Decisão da correção|docs-decisoes-ADR-0002-leitura-componentes]] · [[Memória|Memoria]].
+## Guias de uso
+
+- [[Instalar e abrir uma página ou PDF|Uso-e-instalacao]]
+- [[Privacidade e permissões|Seguranca-e-privacidade]]
+
+## Referências de entrega
+
+- [[Critérios, evidências e limites dos testes|Aceite-do-MVP]]
+- [[Changelog|CHANGELOG]] · [[Inventário de dados|Inventario-de-dados]] · [[Glossário|Glossario]] · [[Memória de execução|Memoria]]
+- [Project público #33](https://github.com/users/BrunodosSantosVaz/projects/33) · [Releases](https://github.com/BrunodosSantosVaz/mla/releases)
+
+O pacote experimental corrigido aguarda novo teste do dono no Edge. [[Correção e evidências|Correcao-26]] · [[Decisão da correção|docs-decisoes-ADR-0002-leitura-componentes]].
+
+![Leitor no Edge com texto fictício — pacote experimental](assets/reader-desktop.png)
