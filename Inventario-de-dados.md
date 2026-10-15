@@ -14,3 +14,5 @@ Inventário técnico do MVP, derivado dos usos de `chrome.storage.local`, da ext
 O conteúdo pode incluir dados pessoais ou sensíveis; o projeto adota ASVS L2. O tratamento local acontece por ação da pessoa (abertura de página/PDF ou concessão opcional por site). Não se presume consentimento para transmissão, publicidade, analytics ou sincronização: não existem no MVP. Qualquer coleta futura exige uma decisão específica antes da implementação.
 
 Preferências e domínios podem revelar hábitos de leitura a quem tiver acesso ao perfil do navegador. Proteja o perfil e o dispositivo. Não há exportação ou backup de preferências implementado, nem promessa de limpeza imediata da memória gerenciada pelo navegador. Consulte [[Seguranca-e-privacidade]] e [[Operacao]].
+
+A #32 acrescenta `alignment: center` e `widthMode: full/custom` à preferência local existente. A largura numérica legada é preservada; sem `widthMode`, é tratada como personalizada. O estado aberto/fechado do índice é transitório e não é armazenado.

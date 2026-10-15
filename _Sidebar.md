@@ -24,3 +24,5 @@
   * [Inventário de dados](Inventario-de-dados)
   * [Glossário](Glossario)
   * [Changelog](CHANGELOG)
+
+- [[Decisão de layout|docs-decisoes-ADR-0003-layout-leitura]]

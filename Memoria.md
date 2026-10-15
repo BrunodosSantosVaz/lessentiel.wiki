@@ -27,3 +27,7 @@
 
 - PR #31 integrado: tema Auto acompanha o sistema e tem teste próprio. A consolidação #21 preserva essa documentação. A #26 segue em QA humano e bloqueia produção; teste automatizado não remove esse bloqueio.
 - Controller antigo de push falhou ao ler ProjectV2 número 0 da main anterior à aplicação; o Controller do evento pull_request lê a configuração atual e passou. Não desabilitar checks; conferir a configuração ao preparar a primeira release.
+
+## Reteste #32
+
+O dono confirmou texto, mas não aprovou visual; #26 continua bloqueando publicação. Correção complementar #32: não recolocar o índice dentro do header, não limitar `full` a 1000px e preservar `center` ao carregar preferências. Modelo privado usado apenas para direção visual. CA-03 exige raio14px e consulta botão Índice por nome parcial; o botão secundário se chama Recolher navegação para evitar ambiguidade, sem alterar teste protegido. Georgia é fonte nativa opcional com fallback; fontes WOFF2 continuam incluídas.

@@ -45,3 +45,5 @@ situacao: planejada
 O protótipo F3 apresenta os fluxos principais da experiência. Ele é uma referência de interação e design, não uma implementação das funções do MVP.
 
 A opção Auto de RN-0002 é verificada pelo cenário #30 em tests/regression/reader.spec.ts: sistema claro/escuro, persistência e prioridade da escolha manual.
+
+A #32 complementa a evidência RN-0002 em quatro cenários de `tests/regression/layout.spec.ts`: grupos horizontais, índice lateral, centralização/largura total persistidas e recolhimento do painel por teclado.

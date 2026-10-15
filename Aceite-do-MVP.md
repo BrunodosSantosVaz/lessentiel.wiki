@@ -2,7 +2,7 @@
 
 ## Versão e evidência
 
-Conferência da tarefa [#21](https://github.com/BrunodosSantosVaz/mla/issues/21), em 15/10/2026, sobre o código `a5a9041` da `develop` (versão interna 0.1.0). O épico [#15](https://github.com/BrunodosSantosVaz/mla/issues/15) aguarda candidata e homologação; este relatório não declara publicação em produção.
+Conferência inicial da tarefa [#21](https://github.com/BrunodosSantosVaz/mla/issues/21), em 15/10/2026, sobre o código `a5a9041` da `develop` (versão interna 0.1.0). O épico [#15](https://github.com/BrunodosSantosVaz/mla/issues/15) aguarda candidata e homologação; este relatório não declara publicação em produção.
 
 A CI do PR #31 executou CA-01 a CA-09: **9 passaram**, mais **8 regressões da #26 e uma da #30 passaram**, sem marcas de pendência, em Chromium Playwright 156. Tipos, lint e limites arquiteturais também passaram. `bb verify` e a validação documental passaram. `npm ci` informou zero vulnerabilidades na auditoria npm; isso não substitui os scanners e o `gate` de cada PR.
 
@@ -60,3 +60,7 @@ A primeira prova local foi reprovada pelo dono e originou a #26. O PR #28 foi re
 A #30, PR #31, completa o tema **Auto** previsto no épico. A regressão `tests/regression/reader.spec.ts:#30 RN-0002` verifica mudança do sistema com o leitor aberto, prevalência do tema manual, persistência de `auto` após reabertura e layout em 360 px. Os nove aceites originais foram preservados.
 
 A interface das preferências inicia em pt-BR e permite escolher en/es, conforme DESIGN. CA-08 verifica a seleção explícita; não se declara detecção automática do idioma do navegador.
+
+## Reteste e complemento de layout #32
+
+O dono confirmou a extração e reprovou o conjunto visual no novo reteste. A #32 corrige a organização da barra e do índice, acrescenta Centralizado e remove o teto de pixels no modo 100%. Quatro testes foram escritos antes da correção e falharam no código anterior; depois passaram os nove aceites originais e treze regressões (22 cenários). Testes anteriores preservados. Isso não é homologação humana do visual ou publicação. Evidência em [[docs-decisoes-ADR-0003-layout-leitura]].

@@ -16,9 +16,11 @@ Use o botão da extensão, o atalho `Alt+Shift+R` ou o menu de contexto para abr
 
 O extrator inclui texto já carregado em Shadow DOM aberto, como o componente de artigo observado no MSN. Componentes fechados, conteúdo ainda não carregado e páginas internas do navegador podem não ser lidos. Fragmentos compostos apenas de pontuação ou controles não são exibidos como artigo. Se necessário, aguarde a página carregar e tente novamente. O texto permanece local; a extensão não consulta APIs para buscar a matéria por fora da página.
 
-Na barra, escolha o tema, a fonte e os ajustes de leitura; o tema cobre a tela toda. Os botões `A−` e `A+` ajustam de 14 a 32 px. **Índice** mostra os títulos; **Iniciar rolagem** e a velocidade controlam o movimento automático. **Fechar**, `Escape` ou a ativação manual novamente fecham o leitor, restaurando a página.
+Na barra, escolha o tema, a fonte e os ajustes de leitura; o tema cobre a tela toda. Os botões `A−` e `A+` ajustam de 14 a 32 px. **Índice** abre uma coluna à esquerda do artigo; em telas estreitas abre um painel lateral recolhível. **Recolher navegação** ou Escape fecha esse painel; **Iniciar rolagem** e a velocidade controlam o movimento automático. **Fechar**, `Escape` ou a ativação manual novamente fecham o leitor, restaurando a página.
 
 Escolha **Auto** para acompanhar o tema claro/escuro do sistema. A preferência permanece automática ao reabrir o leitor e muda junto com o sistema enquanto ele estiver aberto. Para manter uma aparência fixa, escolha Branco, Sépia, Escuro ou Preto; nesse caso, mudanças do sistema não alteram a sua escolha.
+
+Use **Alinhamento do texto → Centralizado** para centralizar o texto. Para ocupar toda a largura útil do monitor, leve **Largura do texto** até o último passo, identificado como **100%**. Não há teto de 1.000 px nesse modo. Margens de leitura e o índice aberto reservam seu espaço. O padrão usa Georgia, e as três fontes incluídas continuam no seletor. Alinhamento e largura são salvos neste navegador.
 
 ## PDFs locais
 
@@ -37,3 +39,5 @@ Capturas feitas no Edge do Windows, em perfil isolado e com texto fictício. Nã
 ![Tema escuro](assets/reader-dark.png)
 
 ![Leitor em 360 px](assets/reader-mobile.png)
+
+![Índice lateral, texto centralizado e largura total no Edge](assets/reader-sidebar.png)

@@ -125,3 +125,16 @@ Os quatro temas manuais e o padrão inicial branco permanecem. Uma escolha manua
 | 2026-10-15 | Quatro temas de leitura, fontes WOFF2 offline e licenças OFL no pacote | — |
 | 2026-10-15 | Barra compacta e tema integral solicitados pelo dono após teste no Edge | ADR-0002 |
 | 2026-10-15 | Opção Auto prevista no MVP, persistência e mudança do sistema | Escopo do épico #15 |
+
+## Revisão solicitada no reteste — #32
+
+O dono confirmou que o texto abriu, mas reiterou a identidade visual do modelo, o índice lateral, o alinhamento centralizado e a largura até 100%. Esta solicitação explícita substitui a interpretação visual da primeira correção.
+
+- Barra plana com rótulos ao lado dos controles no desktop, superfície neutra, tipografia de interface `"Segoe UI", system-ui, -apple-system, Arial, sans-serif` e grupos discretos. Em 360 px, rótulos quebram acima dos controles para preservar os alvos de toque.
+- Corpo inicial em Georgia, com fallback Times New Roman/serif do sistema, como na referência. Literata, Atkinson Hyperlegible Next e Lexend continuam disponíveis offline; preferências salvas são preservadas.
+- Tokens de leitura clara: texto `#222222`, auxiliar `#6B6B6B`, links `#1A4FB4`; divisores decorativos `#E3E3E3` e limites funcionais `#858585`. Sépia: auxiliar `#70624F`, links `#7A4B12`, divisor `#E0D4B8`. Temas escuros: auxiliar `#AAAAAA`, divisores `#3E3E3E`/`#333333`. Fundos dos quatro temas preservados. H2 ganha divisor fino, como no modelo.
+- Índice de 260 px em coluna à esquerda, fora da toolbar, com rolagem própria e posição sticky sob a barra. Até 900 px, painel lateral de até 320 px, limitado à janela; link recolhe o painel. Escape recolhe o índice antes de fechar o leitor; foco retorna ao botão de abertura.
+- Alinhamentos À esquerda, Centralizado e Justificado. A largura vai de 560 a 1.000 px e o último passo usa **100% da área disponível**, sem teto fixo em pixels; respeita margens e espaço reservado ao índice. Ambas escolhas persistem localmente.
+- Preservados 44 px de alvo, raio de 14 px e os fundos dos temas vinculados aos aceites existentes. A referência usa raio de 6 px e alvos menores; não se declara cópia pixel a pixel. Nenhum teste de aceite existente foi alterado para acomodar a revisão.
+
+Referência privada utilizada somente para observar estilos; nenhum texto ou dado do arquivo foi copiado. Consulte [[docs-decisoes-ADR-0003-layout-leitura]].

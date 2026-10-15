@@ -14,7 +14,7 @@ PDFs acima de 100 MB são recusados; PDFs digitalizados sem camada de texto não
 
 ## Testes da correção #26
 
-`npm run test:acceptance` continua executando os nove cenários travados do épico #15 e, em seguida, `npm run test:regression`, com nove cenários adicionais: oito da correção de componentes/barra #26 e um de tema automático #30. O comando de regressão também pode ser executado isoladamente após `npm run build`. Nenhum cenário existente em `tests/aceite/` foi alterado.
+`npm run test:acceptance` continua executando os nove cenários travados do épico #15 e, em seguida, `npm run test:regression`, com treze cenários adicionais: oito da #26, um de Auto #30 e quatro de layout #32. O comando de regressão também pode ser executado isoladamente após `npm run build`. Nenhum cenário existente em `tests/aceite/` foi alterado.
 
 O primeiro commit de teste da branch substituta, `512aed2`, contém somente testes e reproduziu a perda do texto e as barras de 235 px no desktop e 621 px em 360 px de largura. A correção passou a extrair o artigo sintético em componentes e o texto já carregado da página pública relatada. Não se usa a página externa como dependência dos testes permanentes.
 
@@ -33,3 +33,7 @@ Para voltar um teste local, desative a extensão, extraia o ZIP anterior verific
 Não há banco remoto, documentos armazenados, backup de servidor ou rotina de migração. Não há exportação/restauração de preferências implementada. O usuário mantém seus PDFs originais e pode reinstalar um ZIP verificado; as opções locais podem ser configuradas novamente. Consulte [[Inventario-de-dados]].
 
 Se houver comportamento inesperado, desative a extensão e remova seus sites automáticos/permissões. Registre versão, SHA-256 e passos com conteúdo sintético. Não publique páginas, PDFs pessoais ou segredos em issues. Use o canal privado descrito em `SECURITY.md` para vulnerabilidades. Não há segredo de execução no produto para rotacionar; credenciais de manutenção da esteira ficam no GitHub e, se comprometidas, devem ser revogadas pelo responsável.
+
+## Reteste do layout #32
+
+Em perfil isolado, conferir barra clara/escura com Georgia, abrir Índice e confirmar coluna à esquerda sem alterar a altura do cabeçalho. Selecionar Centralizado, levar largura a 100%, redimensionar/reabrir e conferir persistência. Em 360 px, conferir ausência de rolagem horizontal, painel dentro da janela e Escape recolhendo o índice antes de fechar o leitor. O relato do dono confirmou a extração, mas ainda não homologou o novo layout.

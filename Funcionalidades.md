@@ -69,3 +69,7 @@ RNs relacionadas: RN-0001 e RN-0002. Os testes adicionais em `tests/regression/r
 ## Tema automático — #30
 
 RN-0002: a opção Auto acompanha o modo claro/escuro do dispositivo usando o mesmo leitor e seus tokens. A preferência local salva é `auto`; o tema resolvido não sobrescreve essa escolha. Mudar o sistema só afeta a apresentação quando Auto está selecionado. O listener é removido ao fechar o leitor. O cenário `#30 RN-0002` verifica sistema claro/escuro, escolha manual, persistência após recarga e layout em 360 px. Não há serviço, dependência, coleta ou permissão nova.
+
+## Layout após reteste — #32
+
+RN-0002: barra com grupos horizontais e paleta neutra, Georgia do sistema como padrão, índice em coluna lateral/painel recolhível, alinhamento `center` e largura `full` persistidos. `tests/regression/layout.spec.ts` verifica aparência estrutural, navegação/rolagem lateral, persistência em 1920 px e teclado em 360 px. A semelhança visual ainda depende de aceite do dono.
