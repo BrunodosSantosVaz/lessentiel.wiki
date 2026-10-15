@@ -6,9 +6,9 @@ Os critérios do MVP vêm do plano aprovado e da entrevista F1. Cada regra é li
 
 O protótipo F3 demonstra localmente os fluxos de leitura. Ele não representa implementação funcional da extensão.
 
-## RF-0002 — Extração local de páginas
+## RF-0002 — Leitura local de páginas
 
-A extensão Chromium lê uma página sob ação explícita, apresenta o artigo principal numa camada isolada e higienizada e mantém o conteúdo no dispositivo.
+A extensão Chromium lê uma página sob ação explícita, apresenta o artigo principal numa camada isolada e higienizada, oferece controles acessíveis de leitura e mantém conteúdo e preferências no dispositivo.
 
 ## RN-0001 — Extração segura de páginas
 
@@ -18,15 +18,15 @@ Dado um artigo legível numa aba Chromium, quando a pessoa acionar a extensão, 
 
 ## RN-0002 — Controles de leitura acessíveis
 
-situacao: planejada
+situacao: vigente
 
-Dado o leitor aberto, quando tema, fonte, tamanho, largura, entrelinha ou alinhamento forem alterados, então a configuração deve atualizar a leitura, respeitar limites e preservar a posição aproximada. O índice navega por título, o tempo usa apenas o texto extraído e a rolagem automática pode iniciar, pausar e ajustar velocidade.
+Dado o leitor aberto, quando tema, família e tamanho da fonte, largura, entrelinha ou alinhamento forem alterados, então a leitura atualiza sem deslocar deliberadamente o texto e a preferência fica apenas no armazenamento local da extensão. O tamanho da fonte permanece entre 14 e 32 px. O índice navega por títulos e mostra o progresso e o tempo estimado com base no texto. A rolagem automática inicia e pausa explicitamente, permite ajustar a velocidade e não inicia sob movimento reduzido.
 
 ## RN-0003 — PDF e preferências locais
 
 situacao: planejada
 
-Dado um PDF local com camada de texto, quando for aberto pelo seletor, então o PDF.js deve extrair o texto neste dispositivo. Arquivos sem texto selecionável recebem mensagem clara. Preferências e sites automáticos ficam exclusivamente em `chrome.storage.local`; permissões de sites são opcionais e específicas.
+Dado um PDF local com camada de texto, quando for aberto pelo seletor, então o PDF.js deve extrair o texto neste dispositivo. Arquivos sem texto selecionável recebem mensagem clara. A lista de sites automáticos fica exclusivamente em `chrome.storage.local`; permissões de sites são opcionais e específicas.
 
 ## RN-0004 — Idiomas e pacote local
 

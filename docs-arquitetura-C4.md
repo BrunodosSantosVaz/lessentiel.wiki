@@ -19,23 +19,17 @@ C4Container
   title Contêineres — Leitor Limpo
   Person(usuario, "Leitor")
   System_Boundary(extensao, "Extensão local Chromium MV3") {
-    Container(ui, "UI da extensão", "TypeScript, HTML e CSS", "Popup e leitor isolado em Shadow DOM")
-    Container(worker, "Service worker", "WXT e APIs Chromium", "Atalho, menu de contexto e injeção sob demanda")
-    Container(content, "Script de conteúdo", "Readability e DOMPurify", "Lê a aba autorizada, extrai e higieniza o artigo localmente")
+    Container(ui, "UI da extensão", "TypeScript, HTML e CSS", "Popup e controles acessíveis no leitor em Shadow DOM")
+    Container(worker, "Service worker", "WXT e APIs Chromium", "Atalhos, menu de contexto, permissões e ciclo de vida")
+    Container(content, "Content scripts", "Readability e DOMPurify", "Extrai e sanitiza conteúdo da aba autorizada")
     Container(pdf, "Leitor PDF local", "PDF.js", "Interpreta arquivo escolhido localmente")
-    ContainerDb(prefs, "Preferências", "chrome.storage.local", "Somente preferências e sites automáticos")
+    ContainerDb(prefs, "Preferências", "chrome.storage.local", "Tema e controles de leitura persistidos localmente")
   }
   Rel(usuario, ui, "Controla leitura")
-  Rel(ui, worker, "Solicita ativação")
-  Rel(worker, content, "Injeta o script empacotado após ação explícita")
+  Rel(ui, worker, "Mensagens de extensão")
+  Rel(worker, content, "Injeta após ação/permissão")
   Rel(usuario, pdf, "Seleciona arquivo local")
   Rel(ui, prefs, "Lê e grava opções")
 ```
 
-## Acesso a páginas
-
-O manifesto pede `activeTab`, `scripting` e `contextMenus`; não declara acesso permanente a todos os sites. O service worker injeta o script de conteúdo empacotado somente na aba que a pessoa escolheu pelo popup, atalho ou menu de contexto. A lista opcional de sites automáticos será tratada pelas permissões opcionais quando essa tarefa for implementada.
-
-O script clona o documento da aba, extrai o artigo com Readability e sanitiza o HTML com DOMPurify antes de inseri-lo em Shadow DOM. A interface não executa scripts da página e remove atributos de evento e origens remotas de recursos. A aba original fica inerte e fora da árvore acessível enquanto o leitor está aberto; fechar o leitor restaura seus atributos anteriores.
-
-Não há backend, banco remoto nem canal de telemetria. O conteúdo dos textos é tratado em memória; somente preferências e lista de sites automáticos persistem no armazenamento local do navegador.
+Não há backend, banco remoto nem canal de telemetria. O conteúdo dos textos é tratado em memória; somente tema e controles visuais persistem em `chrome.storage.local`. O índice e a estimativa de 200 palavras por minuto usam o artigo extraído. A rolagem automática usa `requestAnimationFrame`, tem velocidade ajustável e não inicia sob `prefers-reduced-motion`.

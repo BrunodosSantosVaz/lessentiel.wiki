@@ -30,12 +30,12 @@ O protótipo estático não solicita permissões, não acessa rede nem salva dad
 ### Resultados
 O fluxo visual pode ser revisado sem representar uma entrega funcional do produto.
 
-## RF-0002 — Extração local de páginas
+## RF-0002 — Leitura local de páginas
 
-A primeira fatia funcional do MVP abre o artigo principal numa camada isolada. O conteúdo permanece no dispositivo; CA-01 e CA-02 da RN-0001 estão implementados. Os controles, PDFs, idiomas e pacote final continuam nas tarefas restantes do épico.
+A extensão Chromium ativa o leitor sob ação do usuário, extrai o artigo da aba autorizada, sanitiza a cópia e apresenta títulos, listas e tabelas em um painel isolado. Inclui tema claro/sépia, fonte, tamanho de 14–32 px, largura, entrelinha, alinhamento, índice, estimativa/progresso e rolagem automática ajustável.
 
 ### Finalidade
-Permitir leitura básica de artigos web sem a decoração da página de origem.
+Permitir ler páginas longas sem decoração e adaptar a apresentação às preferências locais.
 
 ### Atores
 Pessoa leitora numa aba comum de navegador Chromium.
@@ -44,10 +44,10 @@ Pessoa leitora numa aba comum de navegador Chromium.
 Uma página HTTP ou HTTPS está aberta e a pessoa aciona o popup, o atalho ou o menu de contexto.
 
 ### Fluxo principal
-O service worker injeta sob demanda o script local, que clona o documento, extrai o artigo e exibe o conteúdo sanitizado num Shadow DOM.
+O service worker injeta sob demanda o script local, extrai e sanitiza o artigo e apresenta os controles no Shadow DOM.
 
 ### Validações
-Os testes CA-01 e CA-02 verificam estrutura semântica, desempenho inferior a 300 ms no fixture sintético, ausência de handlers ativos e nenhuma requisição remota gerada pelo leitor.
+CA-01 a CA-05 verificam extração, segurança, preferências locais, controles, índice, progresso e rolagem acessível.
 
 ### Alternativas e erros
 Quando a página não contém artigo legível, o leitor mostra uma mensagem temporária e não persiste o conteúdo.
@@ -56,4 +56,4 @@ Quando a página não contém artigo legível, o leitor mostra uma mensagem temp
 A ativação manual usa `activeTab` e `scripting`; o manifesto distribuível não pede host permission ampla.
 
 ### Resultados
-A página de origem permanece intacta e volta à árvore acessível quando o leitor é fechado.
+A leitura e suas preferências ficam no dispositivo; PDFs, idiomas e ZIP final seguem na tarefa #20.

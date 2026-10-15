@@ -1,5 +1,9 @@
-situacao: planejada
+situacao: vigente
 
 # RN-0002 — Controles de leitura acessíveis
 
-Tema, fonte, tamanho, largura, entrelinha e alinhamento mudam a leitura sem perder o ponto aproximado. Índice, tempo estimado, progresso e rolagem automática permanecem acessíveis por teclado e leitor de tela.
+Dado o leitor aberto, quando tema, família e tamanho da fonte, largura, entrelinha ou alinhamento forem alterados, então a leitura atualiza sem deslocar deliberadamente o texto e a preferência fica apenas no armazenamento local da extensão. O tamanho da fonte permanece entre 14 e 32 px.
+
+O índice lista os títulos extraídos e navega para a seção escolhida. O tempo de leitura estima 200 palavras por minuto; progresso e tempo restante acompanham a rolagem. A rolagem automática inicia e pausa por controle explícito e permite ajustar a velocidade. Com `prefers-reduced-motion: reduce`, ela não inicia.
+
+Os controles têm rótulos acessíveis, foco visível, alvos de toque de pelo menos 44 px e podem ser usados por teclado. Os critérios CA-03, CA-04 e CA-05 cobrem estilos, persistência, índice, progresso, pausa, velocidade e movimento reduzido.
