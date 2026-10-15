@@ -1,0 +1,9 @@
+# Referências e contratos
+
+- [Mozilla Readability](https://github.com/mozilla/readability): extração local do conteúdo principal.
+- [DOMPurify](https://github.com/cure53/DOMPurify): sanitização da marcação extraída antes de exibição.
+- [PDF.js](https://mozilla.github.io/pdf.js/): interpretação local de PDFs com camada de texto.
+- [WXT](https://wxt.dev/): ferramenta de construção de extensões de navegador.
+- [Chrome Extensions — Manifest V3](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3): limites e modelo de extensão Chromium.
+
+As versões aprovadas e as fontes da decisão técnica estão em [[STACK]] e [[docs-pesquisa-f2-stack]].
