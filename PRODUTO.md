@@ -1,6 +1,6 @@
 # Leitor Limpo — Produto
 
-> Proposta da Fundação F1, baseada no plano de 15/10/2026 e na entrevista com o dono. Nome ainda provisório. Decisões pendentes estão identificadas; esta página só se torna contrato após aprovação do dono.
+> Produto aprovado na Fundação F1 em 15/10/2026. Marca e modelo de negócio continuam pendentes; a meta de hoje é entregar um pacote experimental para teste.
 
 ## O que é
 
@@ -35,7 +35,7 @@ PDFs locais podem ser lidos sem internet. Páginas web dependem de conexão para
 | Texto da página ou PDF aberto | Pode conter dados pessoais ou de saúde | Processamento transitório para exibir o modo leitura; não persistir nem transmitir o conteúdo |
 | Preferências e lista de sites automáticos | Preferências de uso e histórico local de domínios | Personalizar a leitura e ativar o recurso nos sites escolhidos; armazenar só no dispositivo |
 
-**Nível ASVS:** proposta L2, aguardando aprovação do dono. O usuário pode abrir documentos arbitrários que contenham dados pessoais ou de saúde; embora o conteúdo seja processado localmente, a extensão precisa proteger esse acesso e o armazenamento local.
+**Nível ASVS:** L2, aprovado pelo dono em 15/10/2026. O usuário pode abrir documentos arbitrários que contenham dados pessoais ou de saúde; embora o conteúdo seja processado localmente, a extensão precisa proteger esse acesso e o armazenamento local.
 
 ## Integrações obrigatórias
 
@@ -65,4 +65,4 @@ Leitura em voz alta, OCR de PDFs digitalizados, anotações/destaques/exportaç�
 
 | Data | O que mudou | ADR |
 | --- | --- | --- |
-| 2026-10-15 | Proposta inicial F1 baseada no plano e entrevista; ASVS L2 e escopo aguardam aprovação | — |
+| 2026-10-15 | Produto e ASVS L2 aprovados pelo dono; decisões técnicas delegadas até o pacote de teste | — |
