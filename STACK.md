@@ -57,9 +57,9 @@ C4Container
 | --- | --- | --- |
 | Testes unitários | Vitest | `npm test` |
 | Testes de aceite | Playwright (navegador Chromium) | `npm run test:acceptance` |
-| Lint | Oxlint (JavaScript e TypeScript) | `npm run lint` |
+| Lint e formatação | Oxlint (JavaScript/TypeScript) e Oxfmt | `npm run lint` verifica lint e formato |
 | Tipos | TypeScript | `npm run typecheck` |
-| Arquitetura | ESLint boundaries e verificações de imports | `npm run test:architecture` |
+| Arquitetura | Script de limites e verificações de imports | `npm run test:architecture` |
 | Cobertura | Vitest V8 | `npm run test:coverage` |
 | Build | WXT | `npm run build` |
 | Pacote instalável | WXT ZIP para Chrome MV3 | `npm run package` |
