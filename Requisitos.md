@@ -1,12 +1,20 @@
 # Requisitos e regras de negócio
 
-Os critérios do MVP vêm do plano aprovado e da entrevista F1. Os requisitos abaixo estão planejados; serão marcados como vigentes conforme o código e os testes forem concluídos.
+Os critérios do MVP vêm do plano aprovado e da entrevista F1. Cada regra é ligada a um teste de aceite antes de sua tarefa implementadora.
+
+## RF-0001 — Protótipo visual
+
+O protótipo F3 demonstra localmente os fluxos de leitura. Ele não representa implementação funcional da extensão.
+
+## RF-0002 — Extração local de páginas
+
+A extensão Chromium lê uma página sob ação explícita, apresenta o artigo principal numa camada isolada e higienizada e mantém o conteúdo no dispositivo.
 
 ## RN-0001 — Extração segura de páginas
 
-situacao: planejada
+situacao: vigente
 
-Dado um artigo legível aberto numa aba Chromium, quando o leitor for ativado, então o conteúdo principal deve aparecer sem decoração, preservando títulos, listas, citações, tabelas e código. HTML extraído é entrada não confiável: scripts e URLs executáveis não podem operar na interface do leitor.
+Dado um artigo legível numa aba Chromium, quando a pessoa acionar a extensão, então o conteúdo principal aparece em coluna única e mantém a estrutura semântica útil. A extensão remove decoração e não executa marcação ou URLs fornecidas pela página. O leitor mantém a página original intacta ao fechar.
 
 ## RN-0002 — Controles de leitura acessíveis
 
