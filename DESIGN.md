@@ -41,7 +41,7 @@ Temas do texto: Branco `#FFFFFF` / `#1A1A1A`; Sépia `#F4ECD8` / `#342D22`; Escu
 | `--fonte-interface` | system-ui, sans-serif | 1rem | 400/600 | 1,5 |
 | `--fonte-codigo` | ui-monospace | 0,9rem | 400 | 1,5 |
 
-A interface começa com fontes do sistema para manter o protótipo offline e pequeno. As três famílias do plano (Literata, Atkinson Hyperlegible Next e Lexend) são o seletor previsto do MVP; licenças e arquivos WOFF2 devem ser conferidos antes de incluí-las no pacote.
+A interface usa system-ui nos controles e inclui Literata, Atkinson Hyperlegible Next e Lexend em WOFF2 para leitura totalmente offline. Os arquivos Latin e Latin Extended e as licenças SIL Open Font License acompanham a extensão em `fonts/`; as três famílias estão disponíveis no seletor do leitor.
 
 ## Espaçamento, raio e sombra
 
@@ -102,3 +102,4 @@ Arquivo navegável `prototype/index.html` no PR F3. Demonstra entrada, abertura 
 | Data | O que mudou | ADR |
 | --- | --- | --- |
 | 2026-10-15 | Identidade, tokens AA, padrões e protótipo inicial | — |
+| 2026-10-15 | Quatro temas de leitura, fontes WOFF2 offline e licenças OFL no pacote | — |
