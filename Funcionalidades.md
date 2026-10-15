@@ -57,3 +57,11 @@ A ativação manual usa `activeTab` e `scripting`. Ativação automática pede u
 
 ### Resultados
 Texto processado não é transmitido nem persistido. Preferências e lista de sites ficam em `chrome.storage.local`; o pacote universal de teste instala manualmente em navegadores Chromium.
+
+## Correção de componentes e barra — #26
+
+A cópia usada pela extração inclui o DOM composto de raízes Shadow DOM abertas, inclusive aninhadas e com slots. A página original não é reescrita: a extensão monta um documento inerte, limita a travessia e sanitiza o resultado com DOMPurify antes de abrir o painel. A cópia rejeita limites excedidos e conteúdo com menos de 80 letras/dígitos úteis; em vez de pontuação ou controles, a pessoa recebe a mensagem de extração indisponível.
+
+Os controles foram agrupados numa barra plana, com tema integral, seleção de tema anunciada, indicador de tamanho e progresso discreto. O título é acrescentado como texto quando falta no corpo. A ativação repetida fecha o painel antes de tentar extrair a página novamente, preservando sua estrutura e foco.
+
+RNs relacionadas: RN-0001 e RN-0002. Os testes adicionais em `tests/regression/reader.spec.ts` cobrem componentes aninhados/slots/restauração, fragmentos vazios, sanitização, tema e altura da barra, além de reflow em 360 px. A evidência e os limites ficam em [[Correcao-26]].

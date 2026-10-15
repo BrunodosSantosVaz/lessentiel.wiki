@@ -36,6 +36,12 @@ Dado o navegador em pt-BR, en ou es, quando a interface abrir, então os rótulo
 
 ## RN-0099 — Protótipo navegável aprovado
 
+## Evidência adicional de RN-0001 e RN-0002
+
+A correção #26 mantém as regras vigentes e amplia a implementação e os testes: `tests/regression/reader.spec.ts` cobre a leitura de componentes abertos, fragmentos vazios, sanitização e restauração (RN-0001), além da barra compacta, estado do tema e layout em 360 px (RN-0002). Os nove cenários de aceite do épico permanecem intactos. Rastreabilidade e limites em [[Correcao-26]].
+
+## Protótipo
+
 situacao: planejada
 
 O protótipo F3 apresenta os fluxos principais da experiência. Ele é uma referência de interação e design, não uma implementação das funções do MVP.

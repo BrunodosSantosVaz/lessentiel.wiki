@@ -12,5 +12,8 @@
   * [Segurança e privacidade](Seguranca-e-privacidade)
   * [Operação](Operacao)
 * Referência
+  * [Correção #26 e evidências](Correcao-26)
+  * [Decisão da correção](docs-decisoes-ADR-0002-leitura-componentes)
+  * [Memória](Memoria)
   * [Referências](Referencias)
   * [Histórico](Historico)

@@ -6,15 +6,21 @@ A extensão Leitor Limpo atende páginas web e arquivos PDF locais em navegadore
 
 ## Pacote de teste
 
-O pacote universal de teste é gerado no projeto com `npm run package:test`. Extraia o ZIP em uma pasta local. No Chrome, Edge ou Brave, abra a página de extensões, ative o modo de desenvolvedor e escolha **Carregar sem compactação**, apontando para a pasta `chrome-mv3` extraída.
+O pacote universal experimental é gerado no projeto com `npm run package:test`, após `npm ci`. Ele habilita o leitor sem as permissões sintéticas do modo de testes. Extraia o ZIP em uma pasta local. No Edge (`edge://extensions`), Chrome (`chrome://extensions`) ou Brave (`brave://extensions`), ative o modo de desenvolvedor e escolha **Carregar sem compactação**, apontando para a pasta que contém `manifest.json` diretamente. O ZIP tem o manifesto na raiz; a pasta não precisa se chamar `chrome-mv3`.
+
+O perfil normal (`npm run package`) mantém o leitor desligado enquanto aguarda homologação. O build usado pela suíte de testes não deve ser distribuído. Ao instalar uma revisão experimental nova, use sua pasta extraída, remova/desative a versão anterior para não ter duas cópias e recarregue a página do artigo.
 
 ## Páginas web
 
 Use o botão da extensão, o atalho `Alt+Shift+R` ou o menu de contexto para abrir o artigo. A extensão pede acesso à página ativa quando necessário. Para ativação automática, abra **Preferências**, informe um endereço como `https://exemplo.com/*` e conceda a permissão específica apresentada pelo navegador. Remova o site nas mesmas preferências para revogar o acesso.
 
+O extrator inclui texto já carregado em Shadow DOM aberto, como o componente de artigo observado no MSN. Componentes fechados, conteúdo ainda não carregado e páginas internas do navegador podem não ser lidos. Fragmentos compostos apenas de pontuação ou controles não são exibidos como artigo. Se necessário, aguarde a página carregar e tente novamente. O texto permanece local; a extensão não consulta APIs para buscar a matéria por fora da página.
+
+Na barra, escolha o tema, a fonte e os ajustes de leitura; o tema cobre a tela toda. Os botões `A−` e `A+` ajustam de 14 a 32 px. **Índice** mostra os títulos; **Iniciar rolagem** e a velocidade controlam o movimento automático. **Fechar**, `Escape` ou a ativação manual novamente fecham o leitor, restaurando a página.
+
 ## PDFs locais
 
-Abra **PDF local** no menu da extensão e selecione um arquivo de até 100 MB. O texto selecionável é extraído no dispositivo. PDFs digitalizados sem camada de texto são identificados; o MVP não inclui OCR.
+Abra **PDF local** no menu da extensão e selecione um arquivo de até 100 MiB e 1.000 páginas. O texto selecionável é extraído no dispositivo. PDFs digitalizados sem camada de texto são identificados; o MVP não inclui OCR.
 
 ## Idioma e privacidade
 

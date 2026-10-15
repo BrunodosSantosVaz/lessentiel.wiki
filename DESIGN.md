@@ -97,9 +97,24 @@ Data `15/10/2026`; hora `14:05` no fuso do usuário; moeda `R$ 1.234,56`; númer
 
 Arquivo navegável `prototype/index.html` no PR F3. Demonstra entrada, abertura de leitor, troca de fonte/tema/tamanho, índice, rolagem automática, seleção local de PDF e fallback da extração. O preview de rede social está em `assets/social-preview.png`; upload ao GitHub permanece pendente, pois exige a tela de configurações.
 
-## Histórico de mudanças
+## Revisão da barra de leitura — #26
+
+Em 15/10/2026, após testar o pacote no Edge, o dono pediu uma barra semelhante à referência HTML local que apresentou: grupos compactos, bordas discretas e foco no texto. Esta revisão foi solicitada expressamente na conversa; não altera a identidade, as famílias tipográficas nem os limites de tamanho já aprovados.
+
+- A barra é plana, sem cartão ou sombra, com grupos de tema, fonte, tamanho, largura, entrelinha e alinhamento. Controles de índice, rolagem, velocidade e PDF ficam numa linha auxiliar.
+- Tema branco, sépia, escuro e preto se aplica ao fundo da tela inteira, à barra e ao texto. A seleção do tema tem `aria-pressed`, fundo invertido e foco visível.
+- Preservar `--raio-padrao: 14px`, `--alvo-toque: 44px` e os espaços de 4, 8, 12, 16, 24 e 32 px. A borda dos controles passa a 1 px e o progresso a 2 px.
+- Tipografia da barra: system-ui, 14 px nos controles e 12 px em rótulos/metadados. O corpo mantém Literata e as alternativas offline. No Windows, a família da interface é resolvida pelo sistema.
+- Token de texto auxiliar de leitura: `--leitura-suave` usa `#50635F` no claro/sépia e `#B8C1BD` no escuro/preto. O foco escuro usa `#8AB4F8`; texto e limites mantêm contraste perceptível.
+- Em 360 px, os grupos se reorganizam em duas colunas, sem rolagem horizontal geral, mantendo os alvos de 44 px. O índice é recolhível; a altura efetiva da barra orienta o deslocamento dos títulos.
+- O título extraído aparece no início do artigo quando o extrator não o inclui no corpo. A marcação e os controles da página original não são reutilizados como interface da extensão.
+
+A referência contém informação de terceiros e foi usada somente para direção visual; seu texto, arquivo e dados não fazem parte do repositório nem desta Wiki. Consulte [[docs-decisoes-ADR-0002-leitura-componentes]] e [[Correcao-26]].
+
+## Histórico da revisão
 
 | Data | O que mudou | ADR |
 | --- | --- | --- |
 | 2026-10-15 | Identidade, tokens AA, padrões e protótipo inicial | — |
 | 2026-10-15 | Quatro temas de leitura, fontes WOFF2 offline e licenças OFL no pacote | — |
+| 2026-10-15 | Barra compacta e tema integral solicitados pelo dono após teste no Edge | ADR-0002 |
