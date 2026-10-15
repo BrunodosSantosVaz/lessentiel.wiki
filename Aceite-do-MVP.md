@@ -73,3 +73,5 @@ Validação oficial da #34: `npm run test:acceptance` aprovou os nove critérios
 
 ## Complemento #36
 Sete cenários novos falharam antes da implementação, com dois adicionais de controle local e rejeição de fonte remota. As regressões usam fontes realmente renderizadas (CDP), leitura automática de HTML/PDF, retorno ao original, restauração do scroll, temas e interface. Os nove aceites permanecem, com autorização de alteração registrada na #36: “pode arrumar os testes para as novas situações”. Ajustes preservam critérios e limites: cor Escuro, scroll da janela e origem exibida sem wildcard. O teste de impressão captura o estado da página antes de ativar o leitor, pois o body agora é ocultado durante a leitura.
+
+Validação #36 no código a0c21dd: nove aceites e trinta regressões aprovados (39 cenários). Lint, tipos, arquitetura, bb verify e docs validate passaram. Edge 155 também confirmou as três famílias customizadas com glifos reais via CDP, os dois documentos locais, rolagem nativa e retorno ao PDF original.
