@@ -1,4 +1,4 @@
-situacao: vigente
+situacao: planejada
 
 # RN-0099 — Protótipo navegável
 
