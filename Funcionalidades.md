@@ -2,6 +2,8 @@
 
 ## Protótipo navegável F3
 
+RF-0001 registra este fluxo demonstrativo. O teste de smoke verifica a navegação local do protótipo; ele não é teste de aceite do MVP.
+
 A página de protótipo permite abrir uma demonstração de leitura, recolher o índice, alternar tema e tamanho e experimentar a seleção de PDF. Esses controles demonstram a interface; o PDF ainda não é interpretado neste protótipo.
 
 ### Finalidade

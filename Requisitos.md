@@ -28,6 +28,6 @@ Dado o navegador em pt-BR, en ou es, quando a interface abrir, então os rótulo
 
 ## RN-0099 — Protótipo navegável aprovado
 
-situacao: vigente
+situacao: planejada
 
 O protótipo F3 apresenta os fluxos principais da experiência. Ele é uma referência de interação e design, não uma implementação das funções do MVP.
