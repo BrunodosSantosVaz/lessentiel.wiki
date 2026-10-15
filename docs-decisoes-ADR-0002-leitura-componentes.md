@@ -8,7 +8,7 @@ O dono testou o ZIP experimental no Edge, relatou texto composto só de pontuaç
 
 ## Decisão
 
-Montar uma cópia inerte da árvore composta, incluindo raízes abertas e slots, antes de Readability. Excluir conteúdo executável durante a cópia e manter DOMPurify na fronteira de exibição. Limitar recursos e rejeitar fragmentos sem texto útil. Fechar o painel existente antes de tentar uma nova extração.
+Montar uma cópia inerte da árvore composta, incluindo raízes abertas e slots, antes de Readability. Excluir conteúdo executável durante a cópia, preservar metadados editoriais e JSON-LD apenas como dados inertes limitados e manter DOMPurify na fronteira de exibição. Limitar recursos e rejeitar fragmentos sem texto útil. Fechar o painel existente antes de tentar uma nova extração.
 
 Agrupar os controles existentes numa barra plana e compacta. Manter alvos de 44 px, foco visível e o raio de 14 px usado pelo design e pelos testes; aplicar o tema a toda a tela e anunciar seleção. Medir a altura real para posicionar os títulos do índice. Não incluir biblioteca ou dependência nova.
 
