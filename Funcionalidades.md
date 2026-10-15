@@ -65,3 +65,7 @@ A cópia usada pela extração inclui o DOM composto de raízes Shadow DOM abert
 Os controles foram agrupados numa barra plana, com tema integral, seleção de tema anunciada, indicador de tamanho e progresso discreto. O título é acrescentado como texto quando falta no corpo. A ativação repetida fecha o painel antes de tentar extrair a página novamente, preservando sua estrutura e foco.
 
 RNs relacionadas: RN-0001 e RN-0002. Os testes adicionais em `tests/regression/reader.spec.ts` cobrem componentes aninhados/slots/restauração, fragmentos vazios, sanitização, tema e altura da barra, além de reflow em 360 px. A evidência e os limites ficam em [[Correcao-26]].
+
+## Tema automático — #30
+
+RN-0002: a opção Auto acompanha o modo claro/escuro do dispositivo usando o mesmo leitor e seus tokens. A preferência local salva é `auto`; o tema resolvido não sobrescreve essa escolha. Mudar o sistema só afeta a apresentação quando Auto está selecionado. O listener é removido ao fechar o leitor. O cenário `#30 RN-0002` verifica sistema claro/escuro, escolha manual, persistência após recarga e layout em 360 px. Não há serviço, dependência, coleta ou permissão nova.

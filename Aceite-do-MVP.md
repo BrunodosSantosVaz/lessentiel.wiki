@@ -2,9 +2,9 @@
 
 ## Versão e evidência
 
-Conferência da tarefa [#21](https://github.com/BrunodosSantosVaz/mla/issues/21), em 15/10/2026, sobre o código `07e79a9` da `develop` (versão interna 0.1.0). O épico [#15](https://github.com/BrunodosSantosVaz/mla/issues/15) aguarda candidata e homologação; este relatório não declara publicação em produção.
+Conferência da tarefa [#21](https://github.com/BrunodosSantosVaz/mla/issues/21), em 15/10/2026, sobre o código `a5a9041` da `develop` (versão interna 0.1.0). O épico [#15](https://github.com/BrunodosSantosVaz/mla/issues/15) aguarda candidata e homologação; este relatório não declara publicação em produção.
 
-`bb test --base develop` executou CA-01 a CA-09: **9 passaram**, mais **8 regressões da #26 passaram**, sem marcas de pendência, em Chromium Playwright 156. Tipos, lint e limites arquiteturais também passaram. `bb verify` e a validação documental passaram. `npm ci` informou zero vulnerabilidades na auditoria npm; isso não substitui os scanners e o `gate` de cada PR.
+A CI do PR #31 executou CA-01 a CA-09: **9 passaram**, mais **8 regressões da #26 e uma da #30 passaram**, sem marcas de pendência, em Chromium Playwright 156. Tipos, lint e limites arquiteturais também passaram. `bb verify` e a validação documental passaram. `npm ci` informou zero vulnerabilidades na auditoria npm; isso não substitui os scanners e o `gate` de cada PR.
 
 ## Matriz critério → regra → teste → entrega
 
@@ -55,6 +55,8 @@ Antes da publicação, baixar o ZIP identificado pela tag e SHA, verificar o SHA
 
 A primeira prova local foi reprovada pelo dono e originou a #26. O PR #28 foi revisado independentemente e mesclado em `07e79a9`, com CI verde e Wiki publicada. Oito regressões adicionais passaram para componentes, metadados, limite de caracteres e barra. O Edge 155 do Windows, em perfil isolado, abriu a matéria relatada com 15 parágrafos; PDF offline, tema e fechamento também foram conferidos no ZIP experimental. O novo teste do dono permanece pendente: não há candidata ou release de produção homologada. Consulte [[Correcao-26]].
 
-## Pendências funcionais explícitas
+## Tema automático e idioma inicial
 
-A implementação atual oferece seleção manual de quatro temas; a opção automática prevista no escopo do épico ainda não está implementada. A suíte atual não cobre esse ponto. A interface das preferências inicia em pt-BR e permite escolher en/es; a seleção automática do idioma inicial do navegador também não está demonstrada pelos cenários. Esses pontos não devem ser apresentados como entregas comprovadas pela aprovação dos nove critérios automatizados.
+A #30, PR #31, completa o tema **Auto** previsto no épico. A regressão `tests/regression/reader.spec.ts:#30 RN-0002` verifica mudança do sistema com o leitor aberto, prevalência do tema manual, persistência de `auto` após reabertura e layout em 360 px. Os nove aceites originais foram preservados.
+
+A interface das preferências inicia em pt-BR e permite escolher en/es, conforme DESIGN. CA-08 verifica a seleção explícita; não se declara detecção automática do idioma do navegador.

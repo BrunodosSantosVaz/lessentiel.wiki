@@ -111,6 +111,12 @@ Em 15/10/2026, após testar o pacote no Edge, o dono pediu uma barra semelhante 
 
 A referência contém informação de terceiros e foi usada somente para direção visual; seu texto, arquivo e dados não fazem parte do repositório nem desta Wiki. Consulte [[docs-decisoes-ADR-0002-leitura-componentes]] e [[Correcao-26]].
 
+## Tema automático — #30
+
+A opção **Auto** completa o tema automático previsto no escopo aprovado do épico #15. Seu nome acessível é “Tema Automático” e a dica é “Automático” em pt-BR; o texto visual curto mantém a barra compacta. Quando selecionada, resolve branco ou escuro conforme `prefers-color-scheme` e acompanha mudanças em tempo real. O estado selecionado continua em Auto, sem transformar a preferência salva em um tema manual.
+
+Os quatro temas manuais e o padrão inicial branco permanecem. Uma escolha manual prevalece sobre o sistema. Em 360 px, os botões de tema usam o token de 8 px no espaço horizontal, preservando alvos de 44 px e ausência de rolagem horizontal. O listener de tema do sistema é removido ao fechar o leitor.
+
 ## Histórico da revisão
 
 | Data | O que mudou | ADR |
@@ -118,3 +124,4 @@ A referência contém informação de terceiros e foi usada somente para direç�
 | 2026-10-15 | Identidade, tokens AA, padrões e protótipo inicial | — |
 | 2026-10-15 | Quatro temas de leitura, fontes WOFF2 offline e licenças OFL no pacote | — |
 | 2026-10-15 | Barra compacta e tema integral solicitados pelo dono após teste no Edge | ADR-0002 |
+| 2026-10-15 | Opção Auto prevista no MVP, persistência e mudança do sistema | Escopo do épico #15 |

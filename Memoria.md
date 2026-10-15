@@ -18,8 +18,12 @@
 - Branches de tarefas podem ter sido criadas antes das implementações. Depois do claim, conferir a base e atualizar por fast-forward da `develop` antes de editar; não reintroduzir marcas de teste pendente de uma branch antiga.
 - `npm run build` é build de testes e libera hosts sintéticos. `npm run package:test` habilita o leitor sem o adaptador de testes; `npm run package` mantém o leitor desligado. Não distribuir `.output/chrome-mv3` após testes como se fosse o pacote experimental verificado.
 - A flag do manifesto está desligada em produção; a configuração WXT atual deriva a constante de variáveis de build e não lê `flags.toml`. Antes de prometer ativação em produção, conferir a ligação entre esses dois mecanismos.
-- A suíte tem nove cenários de navegador; `npm test` não encontra unitários e a cobertura não mede módulos inexistentes de domínio/aplicação. Não reportar isso como cobertura de 80% do código.
+- A suíte tem nove aceites e nove regressões de navegador; `npm test` não encontra unitários e a cobertura não mede módulos inexistentes de domínio/aplicação. Não reportar isso como cobertura de 80% do código.
 - CA-07 substitui as chamadas de permissão na interface apenas em modo de teste; o consentimento nativo e a ativação automática real precisam de conferência em navegador real.
 - Se houver falha de DNS no ambiente de execução, aguardar o fim da instalação antes de repeti-la com rede permitida. Instalações simultâneas no mesmo `node_modules` podem deixar dependências incompletas.
 - A conta proprietária autenticada é necessária para `bb autonomy check` inspecionar os controles de bypass dos rulesets. Não enfraquecer os controles para fazer o comando passar.
 - A janela contratual de publicação é 12:00–21:00 UTC. O ambiente `production` mantém sua aprovação humana. Preview social exige upload pela interface do GitHub e segue pendente.
+- A #30 completa Auto, previsto no escopo do épico. Preferência local salva `auto`; a cor resolvida acompanha o sistema só nesse modo. Não sobrescrever a escolha por light/dark ao mudar o sistema. Remover o listener ao fechar. O teste específico está no runner de regressão, fora de tests/aceite.
+
+- PR #31 integrado: tema Auto acompanha o sistema e tem teste próprio. A consolidação #21 preserva essa documentação. A #26 segue em QA humano e bloqueia produção; teste automatizado não remove esse bloqueio.
+- Controller antigo de push falhou ao ler ProjectV2 número 0 da main anterior à aplicação; o Controller do evento pull_request lê a configuração atual e passou. Não desabilitar checks; conferir a configuração ao preparar a primeira release.

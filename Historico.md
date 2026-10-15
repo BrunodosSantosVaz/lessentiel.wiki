@@ -12,3 +12,7 @@
 
 Mudanças por versão ficam em [[CHANGELOG]]. Evidências e limitações dos testes: [[Aceite-do-MVP]].
 
+
+## Complemento do MVP — tema automático
+
+PR #31 integra a #30: Auto acompanha o sistema, preserva preferência e não interfere nos temas manuais. CI verde com nove aceites e nove regressões; documentação consolidada na #21. A #26 permanece aguardando QA humano e a primeira release não foi publicada.

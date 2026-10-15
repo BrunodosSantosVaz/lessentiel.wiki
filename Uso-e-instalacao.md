@@ -18,6 +18,8 @@ O extrator inclui texto já carregado em Shadow DOM aberto, como o componente de
 
 Na barra, escolha o tema, a fonte e os ajustes de leitura; o tema cobre a tela toda. Os botões `A−` e `A+` ajustam de 14 a 32 px. **Índice** mostra os títulos; **Iniciar rolagem** e a velocidade controlam o movimento automático. **Fechar**, `Escape` ou a ativação manual novamente fecham o leitor, restaurando a página.
 
+Escolha **Auto** para acompanhar o tema claro/escuro do sistema. A preferência permanece automática ao reabrir o leitor e muda junto com o sistema enquanto ele estiver aberto. Para manter uma aparência fixa, escolha Branco, Sépia, Escuro ou Preto; nesse caso, mudanças do sistema não alteram a sua escolha.
+
 ## PDFs locais
 
 Abra **PDF local** no menu da extensão e selecione um arquivo de até 100 MiB e 1.000 páginas. O texto selecionável é extraído no dispositivo. PDFs digitalizados sem camada de texto são identificados; o MVP não inclui OCR.
