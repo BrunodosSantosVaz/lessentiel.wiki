@@ -8,7 +8,7 @@ A extensão L’Essentiel atende páginas web e arquivos PDF locais em navegador
 
 O pacote universal experimental é gerado no projeto com `npm run package:test`, após `npm ci`. Ele habilita o leitor sem as permissões sintéticas do modo de testes. Extraia o ZIP em uma pasta local. No Edge (`edge://extensions`), Chrome (`chrome://extensions`) ou Brave (`brave://extensions`), ative o modo de desenvolvedor e escolha **Carregar sem compactação**, apontando para a pasta que contém `manifest.json` diretamente. O ZIP tem o manifesto na raiz; a pasta não precisa se chamar `chrome-mv3`.
 
-O perfil normal (`npm run package`) mantém o leitor desligado enquanto aguarda homologação. O build usado pela suíte de testes não deve ser distribuído. Ao instalar uma revisão experimental nova, use sua pasta extraída, remova/desative a versão anterior para não ter duas cópias e recarregue a página do artigo.
+O perfil normal (`npm run package`) mantém o leitor desligado enquanto aguarda homologação. O build usado pela suíte de testes não deve ser distribuído. Para atualizar uma revisão experimental sem perder preferências, substitua os arquivos na mesma pasta da extensão, use Recarregar na página de extensões e recarregue o artigo. Não remova a instalação anterior para atualizar; consulte o procedimento da candidata ao final desta página.
 
 ## Páginas web
 
