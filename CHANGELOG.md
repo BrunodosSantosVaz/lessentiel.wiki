@@ -51,3 +51,23 @@ Implementado e validado no Chromium da CI (9 aceites, 36 regressões); revisão 
 - Inclui barra responsiva corrigida, índice hierárquico, imagens editoriais opcionais, citações e popup nativo sem recortes da #38.
 
 Publicação da candidata e digest devem ser conferidos após o workflow; não equivale a homologação ou produção estável.
+
+## [Não publicado]
+
+## [0.1.0] - 2026-10-16
+
+### Adicionado
+
+- Add secure page extraction (#23)
+- Add accessible reading controls (#24)
+- PDF local, permissões e idiomas (#25)
+- Completar tema automático do leitor (#31)
+- Barra de leitura em uma linha com menu adaptativo (#35)
+- Leitura local automática, fontes reais e interface refinada (#37)
+- Aplica a marca L’Essentiel e informações do sistema (#41)
+
+### Corrigido
+
+- Corrigir leitura em componentes e compactar a barra (#28)
+- Índice lateral, texto centralizado e largura total (#33)
+- Corrigir controles e leitura editorial (#39)
