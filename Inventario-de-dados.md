@@ -21,3 +21,6 @@ A #34 usa widthPercent30–100 como largura canônica e inclui alinhamento right
 
 ## Complemento #36
 `automaticLocalFiles`: booleano em storage.local, ligado por padrão nos builds habilitados; muda em Preferências e some ao remover a extensão. `pdf-return-<tabId>`: URL do PDF de origem somente em storage.session, usada para retorno sem ciclo; consumida no retorno ou removida ao fechar a aba/encerrar sessão. A URL source aparece na aba local do leitor e pode integrar o histórico local do navegador; limpar o histórico para removê-la. Texto/bytes do documento continuam transitórios e não são gravados nesses registros. Acesso file:// é controlado pelo navegador, revogável nos detalhes da extensão. Fontes binárias são recursos públicos do pacote; FontFaces temporários são removidos ao fechar.
+
+## #38 — Imagens
+showImages: preferência booleana local; finalidade: optar pela exibição de imagens. Não contém histórico ou conteúdo. URLs das imagens permanecem apenas na memória da sessão e são descartadas ao fechar o leitor. Quando habilitadas, requisições sem Referer vão ao servidor da imagem; o texto continua processado somente no dispositivo.

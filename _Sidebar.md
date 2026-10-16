@@ -32,3 +32,6 @@
 
 - [[Leitura local, fontes e acabamento|Leitura-local-e-acabamento]]
 - [[ADR-0005|docs-decisoes-ADR-0005-leitura-local]]
+
+- [[Leitura editorial e controles|Leitura-editorial-e-controles]]
+- [[ADR-0006|docs-decisoes-ADR-0006-leitura-editorial]]

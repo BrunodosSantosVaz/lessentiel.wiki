@@ -11,3 +11,5 @@ Imprimir abre o diálogo do navegador com o artigo, sem página original, barra 
 Evidência: oito cenários #34 de tests/regression/responsive-toolbar.spec.ts; critérios CA-01 a CA-09 preservados e adaptados à nova interação com autorização do dono.
 
 Complemento #36: medir o conjunto normal antes de recolher; sem controles no overflow, Mais fica oculto. Tempo estimado e restante aparecem acima do artigo. Ao expandir com foco em Mais e ocultá-lo, devolver foco a Índice.
+
+Complemento #38: a seta não existe visualmente junto das opções diretas; aparece apenas no grupo compactado. Menus abrem para baixo e limitam sua altura ao espaço livre. O controle de tamanho foi substituído por − Aa 100% +, mantendo limites e atalhos anteriores. Exibir imagens segue a mesma regra de overflow com acesso por teclado.

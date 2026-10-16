@@ -24,3 +24,6 @@ Extensão Chromium para leitura local e acessível de páginas web e PDFs com te
 O pacote experimental corrigido aguarda novo teste do dono no Edge. [[Correção e evidências|Correcao-26]] · [[Decisão da correção|docs-decisoes-ADR-0002-leitura-componentes]].
 
 ![Leitor no Edge com texto fictício — pacote experimental](assets/refined-1920.png)
+
+## Reteste editorial #38
+Proposta de refinamento: [[Leitura-editorial-e-controles]]. Homologação do dono continua pendente.

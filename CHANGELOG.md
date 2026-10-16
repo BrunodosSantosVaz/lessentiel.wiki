@@ -34,3 +34,12 @@ Correção #26 integrada pelo PR #28. A primeira release permanece pendente de h
 
 ## 0.1.0 experimental — complemento #36
 Corrigidos fontes reais/Aa, recolhimento prematuro e rolagem concorrente. Sépia/Escuro suaves e seleção com sombra. Ativação automática de HTML/PDF locais com acesso do navegador, retorno ao PDF original e controle de automação. Popup e Preferências refeitos, sem Abrir PDF no menu. Sem release de produção.
+
+## Não publicado — #38
+- Controles diretos sem setas duplicadas; menus compactos abrem para baixo.
+- Tamanho segmentado em porcentagem e índice com níveis de títulos.
+- Exibição opcional de imagens editoriais, com anúncios identificáveis removidos.
+- Semântica de citações e HTML editorial em uma coluna.
+- Dimensões e ações do popup revisadas.
+
+Em implementação/revisão; não constitui homologação ou release publicada.

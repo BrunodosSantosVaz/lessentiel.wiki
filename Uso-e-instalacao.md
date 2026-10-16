@@ -16,7 +16,7 @@ Use o botão da extensão, o atalho `Alt+Shift+R` ou o menu de contexto para abr
 
 O extrator inclui texto já carregado em Shadow DOM aberto, como o componente de artigo observado no MSN. Componentes fechados, conteúdo ainda não carregado e páginas internas do navegador podem não ser lidos. Fragmentos compostos apenas de pontuação ou controles não são exibidos como artigo. Se necessário, aguarde a página carregar e tente novamente. O texto permanece local; a extensão não consulta APIs para buscar a matéria por fora da página.
 
-Na barra, escolha o tema, a fonte e os ajustes de leitura; o tema cobre a tela toda. Os botões `A−` e `A+` ajustam de 14 a 32 px. **Índice** abre uma coluna à esquerda do artigo; em telas estreitas abre um painel lateral recolhível. **Recolher navegação** ou Escape fecha esse painel; **Iniciar rolagem** e a velocidade controlam o movimento automático. **Fechar**, `Escape` ou a ativação manual novamente fecham o leitor, restaurando a página.
+Na barra, escolha o tema, a fonte e os ajustes de leitura; o tema cobre a tela toda. O controle **− Aa 100% +** ajusta de 70% a 160% (14–32 px, sendo 100%=20 px). **Índice** abre uma coluna à esquerda do artigo; em telas estreitas abre um painel lateral recolhível. **Recolher navegação** ou Escape fecha esse painel; **Iniciar rolagem** e a velocidade controlam o movimento automático. **Fechar**, `Escape` ou a ativação manual novamente fecham o leitor, restaurando a página.
 
 Escolha **Auto** para acompanhar o tema claro/escuro do sistema. A preferência permanece automática ao reabrir o leitor e muda junto com o sistema enquanto ele estiver aberto. Para manter uma aparência fixa, escolha Branco, Sépia, Escuro ou Preto; nesse caso, mudanças do sistema não alteram a sua escolha.
 
@@ -43,7 +43,7 @@ Capturas feitas no Edge do Windows, em perfil isolado e com texto fictício. Nã
 
 ## Barra em uma linha — #34
 
-Índice é o primeiro ícone. Escolha um círculo para mudar de tema; a seta ao lado abre a lista com nomes. Cada Aa aplica a fonte que representa; mouse e foco mostram seu nome. Use os ícones de alinhamento ou a respectiva lista. Tamanho mostra o valor antes dos botões A−/A+.
+Índice é o primeiro ícone. Escolha um círculo para mudar de tema; a seta só aparece quando o grupo está compactado e abre a lista com nomes abaixo da barra. Cada Aa aplica a fonte que representa; mouse e foco mostram seu nome. Use os ícones de alinhamento ou a respectiva lista. Tamanho usa o controle segmentado − Aa porcentagem +.
 
 Largura usa apenas porcentagem. O botão de três pontos abre Mais opções: nele ficam os controles que não couberam, incluindo largura, entrelinha e rolagem/velocidade quando recolhidos. Ao ampliar a janela eles voltam automaticamente à linha quando há espaço. Imprimir pode estar na linha ou nesse painel; Fechar permanece no final. No formato compacto, os seletores abrem listas nomeadas.
 
@@ -51,3 +51,6 @@ Escape recolhe a lista/painel antes de fechar o índice ou o leitor. Enter e Esp
 
 ## Documentos locais e menu atualizado — #36
 No Edge, abra edge://extensions, entre nos detalhes do Leitor Limpo e ative **Permitir acesso a URLs de arquivo**. Em Preferências, mantenha **Abrir arquivos locais automaticamente** ligado. Reabra/recarregue o HTML ou PDF local: o leitor entra automaticamente; ao fechar um PDF, volta ao original. Se desligar a automação, use o botão de leitura ou o atalho Alt+Shift+R na aba do arquivo. O popup agora oferece leitura e Preferências, sem Abrir PDF. O controle local e o estado de acesso ficam no cartão Documentos locais. PDFs digitalizados precisam de OCR; não há OCR neste produto.
+
+## Leitura editorial e imagens — #38
+O índice diferencia títulos e subtítulos. Citações têm marcação própria; listas, tabelas e código preservam a estrutura em uma coluna. O botão **Exibir imagens** alterna entre ativado/desativado; pode estar em Mais opções numa janela estreita. Imagens começam desligadas e a preferência é salva no dispositivo. Anúncios identificáveis são removidos; ao ativar, as imagens editoriais são requisitadas aos servidores de origem, sem envio do texto e sem Referer. PDFs continuam oferecendo somente o texto extraído.

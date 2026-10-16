@@ -28,3 +28,6 @@ O [[inventário de dados|Inventario-de-dados]] relaciona texto transitório, pre
 
 ## Acesso local — #36
 Builds habilitados acrescentam apenas file:///* aos hosts obrigatórios; nenhum acesso HTTP global é adicionado ao pacote distribuído. O Edge exige o opt-in de URLs de arquivo; o usuário pode revogar e desligar a automação nas Preferências. PDF source rejeita HTTP/HTTPS antes de qualquer fetch. Streaming é limitado a 100 MB; parser a 1000 páginas; saída vira nós de texto. Marca de retorno por aba usa storage.session e não inclui o conteúdo. STRIDE: origem validada contra elevação de acesso; XSS segue sanitização; limites mitigam DoS; documentos não são transmitidos. Caminho local pode aparecer no histórico do próprio navegador. [[Inventario-de-dados]].
+
+## Imagens opcionais — #38
+As imagens são desativadas por padrão; o HTML sanitizado não contém src/srcset executável. A ativação permite buscar somente as URLs editoriais validadas, sem Referer, com carregamento preguiçoso. Nenhum texto, URL de imagem ou documento é salvo; apenas a preferência booleana. O servidor original da imagem recebe uma requisição de rede e pode observar o IP. Não há telemetria da extensão. A filtragem remove marcações publicitárias e domínios de anúncios reconhecidos; não é um bloqueador universal de publicidade.
