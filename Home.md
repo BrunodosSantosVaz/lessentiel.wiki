@@ -17,4 +17,4 @@ Candidata planejada: **0.1.0-rc.1**, distribuída em [Releases](https://github.c
 ## Referência do projeto
 [[Produto|PRODUTO]] · [[Stack|STACK]] · [[Arquitetura|docs-arquitetura-C4]] · [[Design|DESIGN]] · [[Operação|Operacao]] · [[Changelog|CHANGELOG]]
 
-Código documentado: `509b469539bc17901b2f217a6fc1efb37647e8dd`. Histórico e evidências anteriores permanecem nas páginas de referência.
+Código documentado: `568ecd69cc5b4759b6e98d68ef48e76097d51ce2`. Histórico e evidências anteriores permanecem nas páginas de referência.
