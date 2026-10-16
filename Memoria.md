@@ -63,3 +63,5 @@ PDF agora é manual por pedido explícito do dono. Não reintroduzir redireciona
 Commit de testes 031154c, CI38856759795: nove aceites e 37 regressões passaram; três cenários #47 falharam pelo comportamento esperado antes da correção. O Chromium local continua indisponível pela restrição de setsockopt; usar CI do SHA final, sem converter erro ambiental em reprodução funcional. Nova candidata deve ser rc.2, sem mover rc.1. Manter mesma pasta local da instalação ao atualizar para conservar identidade/preferências.
 
 O portão de rastreabilidade exige citação de RN vigente em tests/aceite, não somente regressões. A #47 acrescenta CA-10 em arquivo novo; não alterar linhas dos nove aceites existentes.
+
+A revisão independente encontrou colunas com baselines deslocadas: não exigir pares na mesma altura. Detectar texto dos dois lados com gutter claro. O caso puro adicional conserva ordem mesmo com diferença vertical de 8 unidades. CA-10 foi acrescentado em arquivo próprio; nove aceites existentes intactos. Validação de retorno cobre origem/caminho e igualdade com source; rejeição responde false sem navegar.

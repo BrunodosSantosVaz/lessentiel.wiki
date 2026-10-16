@@ -14,3 +14,5 @@ A extração agrupa fragmentos por posição em linhas e parágrafos. Detecta du
 O teste de comportamento #47 RN-0006 em `tests/regression/polished-reader.spec.ts` verifica abrir/recarregar nativamente, ativar, desativar, reativar e fechar. Os testes #47 RN-0003 desse arquivo e de `tests/regression/pdf-text.spec.ts` verificam um PDF sintético com duas colunas, palavras fragmentadas, hifens e parágrafos. CA-06 mantém texto/limites/arquivo digitalizado; o teste de fonte remota rejeitada continua válido. [[docs-decisoes-ADR-0008-pdf-manual]].
 
 O aceite dedicado `tests/aceite/47-pdf-manual/reader.spec.ts:CA-10` verifica a RN-0006 sem alterar os nove aceites existentes.
+
+A ordenação também cobre colunas com linhas em alturas diferentes, sem exigir baselines coincidentes. A regressão de ativação rejeita retorno para outro PDF local, URL HTTPS ou mensagem de outra página da extensão.

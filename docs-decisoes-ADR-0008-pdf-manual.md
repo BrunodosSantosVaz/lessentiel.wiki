@@ -15,3 +15,5 @@ Injetar no visualizador PDF interno não é suportado. Conservar o redirecioname
 
 ## Validação
 Primeiro commit 031154c contém somente testes. CI 38856759795: nove aceites passaram e três regressões reproduziram corpo de artigo perdido, redirecionamento automático e PDF inteiro em um parágrafo. Implementação f350118 e cenários adicionais estão sujeitos à CI final e revisão independente do PR #48. [[RN-0006-PDF-manual]].
+
+Na revisão, o helper foi dividido pelas etapas de recomposição (COD-09). Foi acrescido teste de colunas com linhas em alturas diferentes e de rejeição de retorno fora do arquivo/página autorizados. Não ampliar tolerâncias de tempo ou desligar checks.

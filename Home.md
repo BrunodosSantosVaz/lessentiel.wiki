@@ -17,4 +17,4 @@ A nova candidata preparada é **0.1.0-rc.2**, com PDFs manuais e correções de 
 ## Referência do projeto
 [[Produto|PRODUTO]] · [[Stack|STACK]] · [[Arquitetura|docs-arquitetura-C4]] · [[Design|DESIGN]] · [[Operação|Operacao]] · [[Changelog|CHANGELOG]]
 
-Código documentado: `f350118757e65e925ad9729b64828b3630afe5b1`. Histórico e evidências anteriores permanecem nas páginas de referência.
+Código documentado: `1c363e691c63d45ee2a999591df46d611321896e`. Histórico e evidências anteriores permanecem nas páginas de referência.
