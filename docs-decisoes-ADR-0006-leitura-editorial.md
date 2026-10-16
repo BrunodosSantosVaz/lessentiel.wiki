@@ -1,6 +1,6 @@
 # ADR-0006 — Controles compactos e leitura editorial
 
-Status: solicitado/aprovado pelo dono em 16/10/2026 nesta conversa; implementação e QA em andamento.
+Status: solicitado/aprovado pelo dono em 16/10/2026 nesta conversa; implementação validada na CI; homologação do dono pendente.
 
 ## Contexto
 O reteste #38 pede remover seletores redundantes no desktop, índice hierárquico, tamanho segmentado conforme captura local, imagens opcionais e popup utilizável. O complemento pede semântica HTML editorial sem múltiplas colunas.

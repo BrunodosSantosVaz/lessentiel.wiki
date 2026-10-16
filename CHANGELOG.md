@@ -42,4 +42,4 @@ Corrigidos fontes reais/Aa, recolhimento prematuro e rolagem concorrente. Sépia
 - Semântica de citações e HTML editorial em uma coluna.
 - Dimensões e ações do popup revisadas.
 
-Em implementação/revisão; não constitui homologação ou release publicada.
+Implementado e validado no Chromium da CI (9 aceites, 36 regressões); revisão independente e homologação do dono são portões separados. Não constitui release publicada.
