@@ -12,7 +12,7 @@ Extensão para ler páginas web e PDFs locais em uma coluna, com temas, tipograf
 - [[Segurança e privacidade|Seguranca-e-privacidade]]
 
 ## Primeira homologação
-Candidata planejada: **0.1.0-rc.1**, distribuída em [Releases](https://github.com/BrunodosSantosVaz/lessentiel/releases). É uma prévia para teste; homologação no navegador do dono permanece pendente.
+A primeira candidata é identificada como **0.1.0-rc.1**. Consulte [Releases](https://github.com/BrunodosSantosVaz/lessentiel/releases) para disponibilidade, pacote e arquivos de verificação. É uma prévia para teste; homologação no navegador do dono permanece pendente.
 
 ## Referência do projeto
 [[Produto|PRODUTO]] · [[Stack|STACK]] · [[Arquitetura|docs-arquitetura-C4]] · [[Design|DESIGN]] · [[Operação|Operacao]] · [[Changelog|CHANGELOG]]

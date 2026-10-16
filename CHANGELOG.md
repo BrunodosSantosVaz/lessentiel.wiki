@@ -52,14 +52,12 @@ Implementado e validado no Chromium da CI (9 aceites, 36 regressões); revisão 
 
 Publicação da candidata e digest devem ser conferidos após o workflow; não equivale a homologação ou produção estável.
 
-## [Não publicado]
-
 ## [0.1.0] - 2026-10-16
 
 ### Adicionado
 
-- Add secure page extraction (#23)
-- Add accessible reading controls (#24)
+- Extração segura de páginas (#23)
+- Controles acessíveis de leitura (#24)
 - PDF local, permissões e idiomas (#25)
 - Completar tema automático do leitor (#31)
 - Barra de leitura em uma linha com menu adaptativo (#35)
