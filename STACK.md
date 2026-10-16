@@ -1,4 +1,4 @@
-# Leitor Limpo — Stack
+# L’Essentiel — Stack
 
 > Decisão F2 autorizada pelo dono em 15/10/2026: as aprovações necessárias até um pacote local compilado para teste foram delegadas ao agente. Consulte ADR-0001 para opções, fontes e consequências.
 
@@ -28,7 +28,7 @@ Perfil `compiled`, sistema `universal`: ZIP da extensão Chromium. Instalação 
 
 ```mermaid
 C4Container
-  title Contêineres — Leitor Limpo
+  title Contêineres — L’Essentiel
   Person(usuario, "Leitor")
   System_Boundary(extensao, "Extensão local Chromium MV3") {
     Container(ui, "UI da extensão", "TypeScript, HTML, CSS", "Popup, toolbar e leitor isolados em Shadow DOM")
@@ -105,3 +105,6 @@ C4Container
 | Data | O que mudou | ADR |
 | --- | --- | --- |
 | 2026-10-15 | Stack inicial para extensão local-first e pacote de teste universal | ADR-0001 |
+
+## Rebranding e candidata #40
+Pacote npm: lessentiel. A stack e suas dependências permanecem inalteradas. O build universal da candidata usa npm run package:test para habilitar o leitor no artefato de homologação, com MLA_TEST_MODE=false e sem os hosts HTTP de teste. O manifesto inclui version_name com o sufixo -rc.N quando BB_RC está definido pela esteira. A versão estável/produção não está sendo publicada; QA humano e os bloqueios de produção permanecem obrigatórios.

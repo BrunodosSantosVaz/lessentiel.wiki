@@ -1,6 +1,6 @@
 # Changelog
 
-Mudanças relevantes do Leitor Limpo. Versões seguem SemVer; esta página usa as categorias Keep a Changelog.
+Mudanças relevantes do L’Essentiel. Versões seguem SemVer; esta página usa as categorias Keep a Changelog.
 
 ## [Não lançado]
 
@@ -43,3 +43,11 @@ Corrigidos fontes reais/Aa, recolhimento prematuro e rolagem concorrente. Sépia
 - Dimensões e ações do popup revisadas.
 
 Implementado e validado no Chromium da CI (9 aceites, 36 regressões); revisão independente e homologação do dono são portões separados. Não constitui release publicada.
+
+## 0.1.0-rc.1 — Candidata para homologação
+- Nova identidade L’Essentiel e ícones fornecidos em variantes clara/escura.
+- Informações do sistema, versão, licença e links oficiais nas Preferências, em três idiomas.
+- Repositório lessentiel, README com identidade e documentação atualizada.
+- Inclui barra responsiva corrigida, índice hierárquico, imagens editoriais opcionais, citações e popup nativo sem recortes da #38.
+
+Publicação da candidata e digest devem ser conferidos após o workflow; não equivale a homologação ou produção estável.

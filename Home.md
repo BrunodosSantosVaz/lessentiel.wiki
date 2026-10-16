@@ -1,4 +1,4 @@
-# Leitor Limpo
+# L’Essentiel
 
 Extensão Chromium para leitura local e acessível de páginas web e PDFs com texto selecionável. Nenhum texto é enviado a servidores.
 
@@ -19,7 +19,7 @@ Extensão Chromium para leitura local e acessível de páginas web e PDFs com te
 
 - [[Critérios, evidências e limites dos testes|Aceite-do-MVP]]
 - [[Changelog|CHANGELOG]] · [[Inventário de dados|Inventario-de-dados]] · [[Glossário|Glossario]] · [[Memória de execução|Memoria]]
-- [Project público #33](https://github.com/users/BrunodosSantosVaz/projects/33) · [Releases](https://github.com/BrunodosSantosVaz/mla/releases)
+- [Project público #33](https://github.com/users/BrunodosSantosVaz/projects/33) · [Releases](https://github.com/BrunodosSantosVaz/lessentiel/releases)
 
 O pacote experimental corrigido aguarda novo teste do dono no Edge. [[Correção e evidências|Correcao-26]] · [[Decisão da correção|docs-decisoes-ADR-0002-leitura-componentes]].
 
@@ -27,3 +27,6 @@ O pacote experimental corrigido aguarda novo teste do dono no Edge. [[Correção
 
 ## Reteste editorial #38
 Proposta de refinamento: [[Leitura-editorial-e-controles]]. Homologação do dono continua pendente.
+
+## Identidade atual
+[[Identidade L’Essentiel, informações e homologação|Identidade-L-Essentiel]]. Nome e ícones fornecidos pelo dono em 16/10/2026.

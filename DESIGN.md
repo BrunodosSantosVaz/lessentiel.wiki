@@ -1,13 +1,13 @@
-# Leitor Limpo — Design
+# L’Essentiel — Design
 
-> F3 aprovada por delegação do dono em 15/10/2026, dentro do limite até um pacote compilado para teste. Identidade visual provisória para o protótipo local; nome comercial segue pendente de validação.
+> F3 aprovada por delegação do dono em 15/10/2026, dentro do limite até um pacote compilado para teste. Identidade atual fornecida/aprovada pelo dono no rebranding #40 em 16/10/2026; os registros anteriores permanecem como histórico.
 >
 > **FE-01:** a interface usa apenas os tokens abaixo; os quatro temas de leitura são tokens semânticos da área de conteúdo.
 
 ## Identidade
 
-- **Nome visual provisório:** Leitor Limpo.
-- **Símbolo:** livro aberto com luz sobre as páginas, sugerindo leitura sem distrações.
+- **Nome visual:** L’Essentiel.
+- **Símbolo:** livro aberto em traço contínuo dentro de um quadrado arredondado, fornecido pelo dono.
 - **Logo:** `assets/brand/logo.svg`.
 - **Ícone global:** `assets/brand/icon.svg`; variações PNG 16, 32, 48 e 128 px em `public/`, usados pelo protótipo e pela extensão.
 - **Uso:** ícone quadrado com cantos suaves, legível a 16 px; logo horizontal em fundo claro. Não recolorir o símbolo nem aplicar sombra.
@@ -151,3 +151,10 @@ Popup/preferências compartilham entrypoints/ui.css: superfície #FFFFFF, canvas
 
 ## Revisão editorial e dos controles — #38
 Solicitação explícita do dono em 16/10/2026; substitui as descrições anteriores conflitantes. Seletores só mostram seta quando compactados; desktop usa opções diretas. Controle segmentado − Aa 100% +, com alvos de 44px e porcentagem relativa ao padrão de 20px. Índice usa listas aninhadas e recuo de 16px por nível. Citações têm filete lateral, respiro e itálico; tabelas, listas, figuras e código usam os tokens existentes e permanecem em coluna única. Popup com largura de 360px (320px em janela estreita), ação principal integral e mensagens que quebram linha. Nenhuma cor nova. Consulte [[Leitura-editorial-e-controles]] e [[docs-decisoes-ADR-0006-leitura-editorial]].
+
+## Identidade L’Essentiel — #40 (vigente)
+Nome com apóstrofo tipográfico: **L’Essentiel**; slug ASCII: **lessentiel**. Os arquivos originais foram copiados antes de seu uso: public/icons/light e public/icons/dark, PNG 16/19/32/38/48/96/128 e SVG. Manifesto usa a variante clara; picture adapta popup, preferências e PDF ao esquema do navegador. Fontes dos ícones preservadas em assets/brand/icon.svg e icon-dark.svg; wordmarks e banners vetoriais claros/escuros em assets/brand. Nenhuma nova fonte externa.
+
+Tokens vigentes da interface: superfície #FFFFFF, canvas #F5F5F7, texto/ação #2C2E3C (tinta do ícone fornecido), auxiliar #626470, divisores #E3E6E2 e foco #174EA6. Variante escura: superfície #1F2130, canvas #181A25, texto #E3E5E7, auxiliar #B5BABD, divisor #42464A, ação #E4E4EA com texto #1F2130. Ícone claro usa papel #F1F1F4 e tinta #2C2E3C; escuro usa #1F2130/#E4E4EA. Temas do artigo, seus fundos e controles permanecem como aprovados nas revisões anteriores. Marca: Georgia/Times New Roman/serif do sistema via --brand-font, 22px na UI e 24px no Sobre; interface segue Segoe UI/system-ui.
+
+A seção Sobre fica depois da ação Salvar, sem deslocar essa ação para baixo das informações institucionais. Exibe versão nativa do pacote, MIT, processamento no dispositivo e autoria; links GitHub, documentação, problemas e versões têm alvos de 44 px, quebra responsiva e noopener/noreferrer. O README recebe banner e acesso à candidata/guia, sem copiar o manual para a raiz. Consulte [[docs-decisoes-ADR-0007-identidade-lessentiel]].

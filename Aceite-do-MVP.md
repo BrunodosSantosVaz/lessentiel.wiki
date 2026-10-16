@@ -2,7 +2,7 @@
 
 ## Versão e evidência
 
-Conferência inicial da tarefa [#21](https://github.com/BrunodosSantosVaz/mla/issues/21), em 15/10/2026, sobre o código `a5a9041` da `develop` (versão interna 0.1.0). O épico [#15](https://github.com/BrunodosSantosVaz/mla/issues/15) aguarda candidata e homologação; este relatório não declara publicação em produção.
+Conferência inicial da tarefa [#21](https://github.com/BrunodosSantosVaz/lessentiel/issues/21), em 15/10/2026, sobre o código `a5a9041` da `develop` (versão interna 0.1.0). O épico [#15](https://github.com/BrunodosSantosVaz/lessentiel/issues/15) aguarda candidata e homologação; este relatório não declara publicação em produção.
 
 A CI do PR #31 executou CA-01 a CA-09: **9 passaram**, mais **8 regressões da #26 e uma da #30 passaram**, sem marcas de pendência, em Chromium Playwright 156. Tipos, lint e limites arquiteturais também passaram. `bb verify` e a validação documental passaram. `npm ci` informou zero vulnerabilidades na auditoria npm; isso não substitui os scanners e o `gate` de cada PR.
 

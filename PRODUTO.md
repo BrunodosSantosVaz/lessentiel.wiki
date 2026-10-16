@@ -1,6 +1,6 @@
-# Leitor Limpo — Produto
+# L’Essentiel — Produto
 
-> Produto aprovado na Fundação F1 em 15/10/2026. Marca e modelo de negócio continuam pendentes; a meta de hoje é entregar um pacote experimental para teste.
+> Produto aprovado na Fundação F1 em 15/10/2026. Nome L’Essentiel e identidade visual aprovados pelo dono em 16/10/2026. A entrega atual é a primeira candidata para homologação; modelo de negócio permanece pendente.
 
 ## O que é
 
@@ -18,7 +18,7 @@ Páginas cheias de distrações e PDFs técnicos em colunas dificultam leituras 
 
 ## Onde roda
 
-Extensão para navegadores Chromium. Edge e Brave são prioritários; Chrome, Opera e Vivaldi são compatibilidade desejada. Abrange páginas web normais e PDFs locais com texto selecionável. Marca e disponibilidade nas lojas ainda precisam ser verificadas.
+Extensão para navegadores Chromium. Edge e Brave são prioritários; Chrome, Opera e Vivaldi são compatibilidade desejada. Abrange páginas web normais e PDFs locais com texto selecionável. A disponibilidade nas lojas ainda precisa ser verificada; a distribuição atual é manual.
 
 ## Login e perfis de acesso
 
@@ -59,10 +59,13 @@ Ativação por ícone, atalho e menu de contexto; extração de páginas; layout
 
 ## Fora do escopo inicial
 
-Leitura em voz alta, OCR de PDFs digitalizados, anotações/destaques/exportação, Firefox e Safari, sincronização entre dispositivos, conta de usuário e serviços que transmitam conteúdo. Marca final e modelo de negócio permanecem decisões futuras.
+Leitura em voz alta, OCR de PDFs digitalizados, anotações/destaques/exportação, Firefox e Safari, sincronização entre dispositivos, conta de usuário e serviços que transmitam conteúdo. O nome L’Essentiel está definido; o modelo de negócio permanece decisão futura.
 
 ## Histórico de mudanças
 
 | Data | O que mudou | ADR |
 | --- | --- | --- |
 | 2026-10-15 | Produto e ASVS L2 aprovados pelo dono; decisões técnicas delegadas até o pacote de teste | — |
+
+## Rebranding #40 — 16/10/2026
+Nome exibido: L’Essentiel. Slug e repositório: lessentiel / BrunodosSantosVaz/lessentiel. Ícones fornecidos pelo dono, em variantes clara/escura. Preservar preferências existentes e as correções de leitura. Preferências passam a informar versão, licença, processamento local e canais do projeto. Nome aplicado a todas as telas/manifesto/menus; detalhes em [[Identidade-L-Essentiel]].

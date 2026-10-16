@@ -1,12 +1,12 @@
-# Arquitetura — Leitor Limpo
+# Arquitetura — L’Essentiel
 
 ## Contexto
 
 ```mermaid
 C4Context
-  title Contexto — Leitor Limpo
+  title Contexto — L’Essentiel
   Person(leitor, "Leitor", "Ativa leitura, ajusta opções e seleciona PDFs locais")
-  System(extensao, "Leitor Limpo", "Extensão Chromium MV3 que apresenta texto limpo localmente")
+  System(extensao, "L’Essentiel", "Extensão Chromium MV3 que apresenta texto limpo localmente")
   System_Ext(web, "Página web aberta", "Fonte lida sob ação explícita do usuário")
   Rel(leitor, extensao, "Usa no próprio navegador")
   Rel(extensao, web, "Extrai conteúdo da aba autorizada")
@@ -16,7 +16,7 @@ C4Context
 
 ```mermaid
 C4Container
-  title Contêineres — Leitor Limpo
+  title Contêineres — L’Essentiel
   Person(usuario, "Leitor")
   System_Boundary(extensao, "Extensão local Chromium MV3") {
     Container(ui, "UI da extensão", "TypeScript, HTML e CSS", "Popup e controles acessíveis no leitor em Shadow DOM")

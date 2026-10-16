@@ -2,7 +2,7 @@
 
 ## Estado atual
 
-A extensão Leitor Limpo atende páginas web e arquivos PDF locais em navegadores baseados em Chromium. A extração e as preferências ficam no dispositivo. O MVP não usa conta, backend ou envio de conteúdo.
+A extensão L’Essentiel atende páginas web e arquivos PDF locais em navegadores baseados em Chromium. A extração e as preferências ficam no dispositivo. O MVP não usa conta, backend ou envio de conteúdo.
 
 ## Pacote de teste
 
@@ -50,7 +50,10 @@ Largura usa apenas porcentagem. O botão de três pontos abre Mais opções: nel
 Escape recolhe a lista/painel antes de fechar o índice ou o leitor. Enter e Espaço acionam botões; sliders mantêm suas teclas nativas. Imprimir usa o diálogo do navegador e prepara somente o artigo. Consulte [[Barra-adaptativa-UI-UX]].
 
 ## Documentos locais e menu atualizado — #36
-No Edge, abra edge://extensions, entre nos detalhes do Leitor Limpo e ative **Permitir acesso a URLs de arquivo**. Em Preferências, mantenha **Abrir arquivos locais automaticamente** ligado. Reabra/recarregue o HTML ou PDF local: o leitor entra automaticamente; ao fechar um PDF, volta ao original. Se desligar a automação, use o botão de leitura ou o atalho Alt+Shift+R na aba do arquivo. O popup agora oferece leitura e Preferências, sem Abrir PDF. O controle local e o estado de acesso ficam no cartão Documentos locais. PDFs digitalizados precisam de OCR; não há OCR neste produto.
+No Edge, abra edge://extensions, entre nos detalhes do L’Essentiel e ative **Permitir acesso a URLs de arquivo**. Em Preferências, mantenha **Abrir arquivos locais automaticamente** ligado. Reabra/recarregue o HTML ou PDF local: o leitor entra automaticamente; ao fechar um PDF, volta ao original. Se desligar a automação, use o botão de leitura ou o atalho Alt+Shift+R na aba do arquivo. O popup agora oferece leitura e Preferências, sem Abrir PDF. O controle local e o estado de acesso ficam no cartão Documentos locais. PDFs digitalizados precisam de OCR; não há OCR neste produto.
 
 ## Leitura editorial e imagens — #38
 O índice diferencia títulos e subtítulos. Citações têm marcação própria; listas, tabelas e código preservam a estrutura em uma coluna. O botão **Exibir imagens** alterna entre ativado/desativado; pode estar em Mais opções numa janela estreita. Imagens começam desligadas e a preferência é salva no dispositivo. Anúncios identificáveis são removidos; ao ativar, as imagens editoriais são requisitadas aos servidores de origem, sem envio do texto e sem Referer. PDFs continuam oferecendo somente o texto extraído.
+
+## L’Essentiel — primeira candidata
+O produto passa a se chamar L’Essentiel. Em Preferências → Sobre, consulte versão, licença e links de documentação/suporte. A versão de homologação é identificada como 0.1.0-rc.1; seu ZIP é instalado manualmente após extração numa pasta nova. Se estiver usando um pacote anterior, remova a extensão antiga antes de carregar a nova pasta e confira o nome/versão em Sobre. O acesso a arquivos precisa do opt-in nativo do navegador. As preferências são conservadas ao atualizar a mesma instalação; remover a extensão apaga seus dados locais conforme o navegador. A prévia ainda depende de homologação do dono e não representa publicação estável em loja.

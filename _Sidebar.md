@@ -35,3 +35,6 @@
 
 - [[Leitura editorial e controles|Leitura-editorial-e-controles]]
 - [[ADR-0006|docs-decisoes-ADR-0006-leitura-editorial]]
+
+- [[Identidade L’Essentiel|Identidade-L-Essentiel]]
+- [[ADR-0007|docs-decisoes-ADR-0007-identidade-lessentiel]]
