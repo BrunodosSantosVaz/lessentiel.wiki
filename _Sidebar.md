@@ -38,3 +38,6 @@
 
 - [[Identidade L’Essentiel|Identidade-L-Essentiel]]
 - [[ADR-0007|docs-decisoes-ADR-0007-identidade-lessentiel]]
+
+- [[RN-0006 — PDF manual|RN-0006-PDF-manual]]
+- [[ADR-0008 — PDF manual|docs-decisoes-ADR-0008-pdf-manual]]

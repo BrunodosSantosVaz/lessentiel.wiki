@@ -45,3 +45,6 @@ A homologação visual do dono e a primeira release continuam pendentes. Os crit
 - [FontFaceSet.add — MDN](https://developer.mozilla.org/en-US/docs/Web/API/FontFaceSet/add)
 - [Acesso local controlado pelo navegador — Chrome Extensions](https://developer.chrome.com/docs/extensions/reference/extension#method-isAllowedFileSchemeAccess)
 - [Padrões de URL e file:// — Chrome Extensions](https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns)
+
+## Revisão #47 — PDF manual
+A descrição de ativação automática de PDF acima registra a entrega #36 e foi substituída pela [[RN-0006-PDF-manual]]. Agora somente HTML local pode abrir automaticamente. PDF permanece nativo até ação explícita; o retorno não precisa mais de marca em storage.session. O texto PDF ganha recomposição por coordenadas. Veja [[Uso-e-instalacao]] e [[docs-decisoes-ADR-0008-pdf-manual]].

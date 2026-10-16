@@ -69,3 +69,15 @@ Publicação da candidata e digest devem ser conferidos após o workflow; não e
 - Corrigir leitura em componentes e compactar a barra (#28)
 - Índice lateral, texto centralizado e largura total (#33)
 - Corrigir controles e leitura editorial (#39)
+
+## [0.1.0-rc.2] — Candidata para homologação
+
+### Corrigido
+- Preservação do corpo de artigos com parágrafos irmãos de um contêiner article de cabeçalho (#47).
+- PDFs locais abrem primeiro no visualizador nativo e alternam manualmente entre original e leitor.
+- Recomposição de linhas, parágrafos e duas colunas claras de PDF, com exibição em uma coluna.
+
+### Alterado
+- Preferência de abertura automática nomeada para HTML local; PDFs exigem ativação explícita.
+
+A candidata será publicada após CI e revisão independente. Conferir versão/digest na release; homologação humana e produção estável continuam pendentes. A URL exata do G1 não pôde ser acessada nesta sessão; a reprodução automatizada é sintética.

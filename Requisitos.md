@@ -54,3 +54,6 @@ A revisão solicitada pelo dono substitui a quebra da toolbar em várias linhas 
 
 ## Complemento solicitado na #36
 RF-0002 inclui detecção de HTML/PDF locais com consentimento de acesso no navegador e preferência de automação. Conservar limites e processamento local; não baixar source remoto no leitor PDF. Fontes devem ser comprovadas pela renderização real. Exibir More/Mais apenas após medir que a barra completa não cabe; usar rolagem nativa do artigo e restauração ao fechar. [[Leitura-local-e-acabamento]].
+
+## RN-0006 — PDF manual (#47)
+A abertura automática de PDF da #36 é substituída por [[RN-0006-PDF-manual]]; HTML local mantém automação opcional. A regra original RN-0003 de processamento, limites e preferências continua vigente. Teste de comportamento #47 RN-0006 em `tests/regression/polished-reader.spec.ts`; recomposição em #47 RN-0003 nos testes de regressão PDF.
