@@ -86,3 +86,6 @@ A candidata será publicada após CI e revisão independente. Conferir versão/d
 - Controles de produção e inventário completo reunidos após manutenção PR50.
 - Flag de produção autorizada pelo dono após homologação da rc.2; nenhuma alteração do código do leitor.
 - Nova candidata rc.3 necessária pelos metadados; publicação estável continua pendente dos portões.
+
+## Publicação confirmada —0.1.0
+Produção em17/10/2026, run39001345753SUCCESS, aprovação humana do ambiente production. Promovidos os mesmos bytes da rc.4; sem reconstrução. Correções G1/PDF manual e rebranding incluídos. A manutenção documental posterior conserva a cópia canônica do ícone e não altera o ZIP distribuído.

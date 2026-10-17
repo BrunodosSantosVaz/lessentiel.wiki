@@ -78,3 +78,6 @@ PR50 publicou os controles na main c3b6fdf. A junção à aplicação conflitou 
 
 ## Janela autorizada em17/10/2026
 O dono autorizou explicitamente publicar agora após o bloqueio horário da simulação39000293699. A janela vigente passa a03:00–21:00UTC (00h–18h de Brasília); horários12–21UTC descritos acima são históricos. Mudança limitada ao contrato, com ADR-0011, revisão e sincronização formal. A aprovação humana do ambiente production permanece obrigatória. [[docs-decisoes-ADR-0011-janela-publicacao]].
+
+## Primeira produção confirmada —17/10/2026
+Publish39001345753SUCCESS após aprovação humana; versão0.1.0/merge4f69e20. Fonte da candidata a89d340, Wiki da entrega efd8b788, ZIP da rc.4 promovido sem rebuild e sem mudança de hash. Atenção: has_release ativa DOC-17 somente após o primeiro tag estável; manter cópia funcional idêntica da marca em docs/design/icone.svg e exceção registrada no manifesto. A regra não aceita apenas os ícones já presentes em assets/brand/public. O retorno main→develop pode exigir PR mesmo com ancestralidade; a proteção do novo CA-10 requer recibo da aprovação original do dono, nunca alteração ou enfraquecimento dos testes.

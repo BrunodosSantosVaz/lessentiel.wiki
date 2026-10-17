@@ -29,3 +29,6 @@ A manutenção PR50 entrou na main em c3b6fdf. A tarefa #52 combina seus control
 
 ## Janela autorizada em17/10/2026
 O dono autorizou explicitamente publicar agora após o bloqueio horário da simulação39000293699. A janela vigente passa a03:00–21:00UTC (00h–18h de Brasília); horários12–21UTC descritos acima são históricos. Mudança limitada ao contrato, com ADR-0011, revisão e sincronização formal. A aprovação humana do ambiente production permanece obrigatória. [[docs-decisoes-ADR-0011-janela-publicacao]].
+
+## Produção confirmada
+Versão0.1.0 publicada pelo run39001345753 após aprovação humana, épico15Done e milestone fechado. Tags/candidatas preservados, ZIP idêntico à rc.4 e procedência verificada. Manutenção posterior registra ícone canônico DOC-17 e apresentação da versão; seu delta não altera caminhos de artefato. A sincronização final segue o PR protegido, com teste CA-10 já aprovado na #47.
