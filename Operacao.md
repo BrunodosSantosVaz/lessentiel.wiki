@@ -53,3 +53,6 @@ Rc.2 aprovada pelo dono. Regularizar #49 pela manutenção do plano de controle,
 
 ## Preparação #52
 PR50 integrado à main. Inventário completo, checklist de produção e flag autorizada reunidos na release; próxima candidata rc.3. As variáveis MLA_FEATURE_READER, MLA_TEST_MODE e BB_RC controlam apenas a compilação; não há variáveis ou chaves para o usuário instalado. Conferir ausência de adaptador sintético no ZIP. A rc.3 não altera o código funcional da rc.2 aprovada. A publicação estável ainda não foi concluída.
+
+## Janela autorizada em17/10/2026
+O dono autorizou explicitamente publicar agora após o bloqueio horário da simulação39000293699. A janela vigente passa a03:00–21:00UTC (00h–18h de Brasília); horários12–21UTC descritos acima são históricos. Mudança limitada ao contrato, com ADR-0011, revisão e sincronização formal. A aprovação humana do ambiente production permanece obrigatória. [[docs-decisoes-ADR-0011-janela-publicacao]].

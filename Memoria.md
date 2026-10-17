@@ -75,3 +75,6 @@ Na manutenção sem aplicação, CodeQL detectou JavaScript pela stack do reposi
 
 ## Integração #52
 PR50 publicou os controles na main c3b6fdf. A junção à aplicação conflitou somente no README/manifesto: preservar o inventário completo da aplicação e incorporar RF-0003, nunca substituí-lo pelo inventário reduzido da manutenção. Código funcional idêntico à rc.2; mudança em flags/checklist/Wiki exige rc.3 pelo gate de SHA. O dono autorizou flag e produção; janela e ambiente protegido continuam obrigatórios.
+
+## Janela autorizada em17/10/2026
+O dono autorizou explicitamente publicar agora após o bloqueio horário da simulação39000293699. A janela vigente passa a03:00–21:00UTC (00h–18h de Brasília); horários12–21UTC descritos acima são históricos. Mudança limitada ao contrato, com ADR-0011, revisão e sincronização formal. A aprovação humana do ambiente production permanece obrigatória. [[docs-decisoes-ADR-0011-janela-publicacao]].

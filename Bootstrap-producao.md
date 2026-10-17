@@ -26,3 +26,6 @@ Main com controles coerentes para receber a release; fonte do programa e bytes d
 
 ## Integração #52
 A manutenção PR50 entrou na main em c3b6fdf. A tarefa #52 combina seus controles com o inventário integral da aplicação, preservando RF-0001/RF-0002 e acrescentando RF-0003. A ordem do dono autoriza leitor-avancado em production. Não há alteração de código do leitor, dependências ou testes protegidos; os testes operacionais recebem apenas a formatação existente. A candidata seguinte deve ser rc.3, sem sobrescrever rc.2. Produção ainda pendente dos portões e da aprovação do ambiente.
+
+## Janela autorizada em17/10/2026
+O dono autorizou explicitamente publicar agora após o bloqueio horário da simulação39000293699. A janela vigente passa a03:00–21:00UTC (00h–18h de Brasília); horários12–21UTC descritos acima são históricos. Mudança limitada ao contrato, com ADR-0011, revisão e sincronização formal. A aprovação humana do ambiente production permanece obrigatória. [[docs-decisoes-ADR-0011-janela-publicacao]].
