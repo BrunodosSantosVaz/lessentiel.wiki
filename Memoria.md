@@ -81,3 +81,6 @@ O dono autorizou explicitamente publicar agora após o bloqueio horário da simu
 
 ## Primeira produção confirmada — 17/10/2026
 Publish 39001345753SUCCESS após aprovação humana; versão 0.1.0 / merge 4f69e20. Fonte da candidata a89d340, Wiki da entrega efd8b788, ZIP da rc.4 promovido sem rebuild e sem mudança de hash. Atenção: has_release ativa DOC-17 somente após o primeiro tag estável; manter cópia funcional idêntica da marca em docs/design/icone.svg e exceção registrada no manifesto. A regra não aceita apenas os ícones já presentes em assets/brand/public. O retorno main→develop pode exigir PR mesmo com ancestralidade; a proteção do novo CA-10 requer recibo da aprovação original do dono, nunca alteração ou enfraquecimento dos testes.
+
+## #60 — Não gravar rc no campo de exibição
+Publish compilado promove os mesmos bytes: BB_RC no version_name sobrevive à publicação estável. Campo deve seguir a versão do pacote, sem sufixo; a prévia é identificada no tag/ZIP. Teste unitário com BB_RC=4 falhou em 4af48ce antes da correção. A regressão Sobre usa manifest.version e igualdade exata, preservando a validade em patches futuros. Nenhum aceite protegido foi alterado.

@@ -51,3 +51,5 @@
 - [[Plano original preservado|Plano-original]]
 
 - [[ADR-0011 — Janela de publicação|docs-decisoes-ADR-0011-janela-publicacao]]
+
+- [[Identificação da versão instalada|Correcao-versao-60]]

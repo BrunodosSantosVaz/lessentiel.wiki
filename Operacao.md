@@ -61,3 +61,6 @@ O dono autorizou explicitamente publicar agora após o bloqueio horário da simu
 Publish 39001345753 concluiu com sucesso após confirmação humana. PR 46 integrado à main 4f69e2025992e8be9421ac605855985cee0ea0f4, tag imutável v0.1.0, épico #15 em Done e milestone fechado. ZIP de 896998 bytes, SHA-256 b21d2213f2224e6d54d57e636e2fbf55a779c1751943bccda030cb0b65476705, idêntico à rc.4. Sem recompilação na promoção. A janela vigente é 03:00–21:00UTC.
 
 Após o primeiro tag estável, DOC-17 exige literalmente docs/design/icone.svg, mesmo em repositório público com identidade funcional em assets/brand e public/icons. A manutenção registra nesse caminho o mesmo SVG aprovado e o declara arquivo funcional; não alterar framework nem desligar o check. O retorno à develop leva somente testes já aprovados e exige o recibo da decisão original, sem modificar seu conteúdo.
+
+## #60 — Metadados de versão
+BB_RC identifica a etapa da esteira e não altera a versão mostrada na extensão. Manifest.version_name acompanha package.json para permitir a promoção dos mesmos bytes sem exibir uma prévia no navegador. Patch preparado: 0.1.1. Cortar a release com a versão já registrada e o changelog revisado; não substituir assets ou tags de 0.1.0. [[Correcao-versao-60]].

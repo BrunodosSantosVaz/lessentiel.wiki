@@ -92,3 +92,6 @@ O extrator preserva parágrafos fora de contêineres article, mantendo sanitiza�
 
 ## RF-0003 — Controles operacionais
 O plano de controle na main é documentado separadamente em [[Bootstrap-producao]]. O inventário do bootstrap não declara que o programa da release já foi promovido.
+
+## #60 — Identificação da versão
+A versão mostrada na instalação e em Sobre corresponde à versão numérica do pacote, sem o identificador rc. Prévia é identificada no GitHub; a promoção preserva os bytes. [[Correcao-versao-60]].
