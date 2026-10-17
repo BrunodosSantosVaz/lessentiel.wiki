@@ -68,3 +68,5 @@ A revisão independente encontrou colunas com baselines deslocadas: não exigir 
 
 ## 17/10/2026 — preparação de produção
 Dono aprovou rc.2 e produção. Main ainda era Fundação inicial, sem aplicação/package/contrato, com workflows bb-framework e perfil deploy. Regularizar via manutenção operacional, não merge manual de release. comando.sh adia comandos somente pela regra nativa de nenhum artefato presente; conservar comandos/scanners. Inventário da manutenção cobre plano de controle; o manifesto da aplicação fica na release. Scanners CodeQL analisar verde não significava agregado verde: alertas1/2 são asserções de teste, confirmadas como falso positivo por revisão independente (ADR-0010). Sem mudar testes ou scanner. Janelaautonomia12–21UTC e aprovação ambienteproduction continuam. RC2 precisa continuar imutável; mudanças de checklist/flags/manifesto exigem candidata nova pelo gate deSHA.
+
+A main inicial ainda guardava o plano original na raiz pública. A manutenção preserva seu conteúdo integral em Plano-original na Wiki antes de remover somente a cópia rastreada da main; o arquivo pessoal do checkout original não é alterado.

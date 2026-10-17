@@ -47,3 +47,5 @@
 - [[Decisão dos controles|docs-decisoes-ADR-0009-bootstrap-producao]]
 - [[Classificação CodeQL|docs-decisoes-ADR-0010-codeql-testes]]
 - [[Exceções e classificações|Excecoes-de-padroes]]
+
+- [[Plano original preservado|Plano-original]]
