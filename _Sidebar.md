@@ -41,3 +41,9 @@
 
 - [[RN-0006 — PDF manual|RN-0006-PDF-manual]]
 - [[ADR-0008 — PDF manual|docs-decisoes-ADR-0008-pdf-manual]]
+
+- [[Preparação da primeira produção|Bootstrap-producao]]
+- [[Auditoria de segurança17/10/2026|Auditoria-2026-10-17]]
+- [[Decisão dos controles|docs-decisoes-ADR-0009-bootstrap-producao]]
+- [[Classificação CodeQL|docs-decisoes-ADR-0010-codeql-testes]]
+- [[Exceções e classificações|Excecoes-de-padroes]]

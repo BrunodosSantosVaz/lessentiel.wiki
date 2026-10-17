@@ -89,3 +89,6 @@ Finalidade: identificar o produto e oferecer versão/suporte. Ator: pessoa leito
 
 ## Correção #47 — artigos completos e PDF manual
 O extrator preserva parágrafos fora de contêineres article, mantendo sanitização e uma única região de artigo. No PDF local, o fluxo é visualizador nativo → ação explícita → leitor → ação repetida/Fechar → visualizador nativo. O controle de automação é exclusivo para HTML. Fragmentos PDF são agrupados por geometria para recompor texto e duas colunas claras, com apresentação em uma coluna. Mesmos limites, permissões, privacidade e erros de RN-0003; ativação revisada em [[RN-0006-PDF-manual]]. Casos #47 em `reader.spec.ts`, `polished-reader.spec.ts` e `pdf-text.spec.ts` cobrem os resultados. A reprodução de artigo é sintética: a URL exata do G1 não foi acessível nesta sessão. A diagramação PDF é heurística; usar o original para layouts complexos. Não há nova API, dado persistido, dependência ou mudança de C4.
+
+## RF-0003 — Controles operacionais
+O plano de controle na main é documentado separadamente em [[Bootstrap-producao]]. O inventário do bootstrap não declara que o programa da release já foi promovido.

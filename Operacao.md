@@ -47,3 +47,6 @@ O ZIP de teste mantém leitura ligada e testMode desligado; host_permissions dev
 
 ## #40 — Nome e homologação
 Repositório oficial: https://github.com/BrunodosSantosVaz/lessentiel. O quadro mantém o número 33 e seus 15 estados; apenas o título foi atualizado. A candidata é cortada de develop por bb release cut, compilada pelo workflow Candidate e publicada como prerelease imutável v0.1.0-rc.N. Seus assets incluem ZIP, checksums, SBOM e procedência quando suportada. O ZIP a testar é o asset da candidata; não recompilar depois de sua verificação. Não aprovar production nesta etapa. A página do GitHub poderá exibir develop durante homologação para mostrar o README e os ícones atuais, mantendo main como branch protegida de produção; restaurar main como padrão antes da publicação estável.
+
+## Primeira publicação — preparação17/10/2026
+Rc.2 aprovada pelo dono. Regularizar #49 pela manutenção do plano de controle, registrar checklist/auditoria e flags na release e gerar candidata coerente. [[Bootstrap-producao]]; [[Auditoria-2026-10-17]]. Respeitar janela12–21UTC; nunca aprovar production por API. Aguardando execução dos portões, sem produção concluída.

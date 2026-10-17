@@ -59,3 +59,6 @@ RF-0002 inclui detecção de HTML/PDF locais com consentimento de acesso no nave
 A abertura automática de PDF da #36 é substituída por [[RN-0006-PDF-manual]]; HTML local mantém automação opcional. A regra original RN-0003 de processamento, limites e preferências continua vigente. Teste de comportamento #47 RN-0006 em `tests/regression/polished-reader.spec.ts`; recomposição em #47 RN-0003 nos testes de regressão PDF.
 
 O aceite dedicado `tests/aceite/47-pdf-manual/reader.spec.ts:CA-10` verifica a RN-0006 sem alterar os nove aceites existentes.
+
+## RF-0003 — Plano de controle da primeira publicação
+Configuração, esteira gerada, contrato de autonomia preservado e checklist local formam a manutenção da main em [[Bootstrap-producao]]. Não equivalem a aplicação publicada.
