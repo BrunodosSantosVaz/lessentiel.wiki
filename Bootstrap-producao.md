@@ -16,10 +16,13 @@ A manutenção #49 parte da main, restaura a configuração compiled/lessentiel/
 tests/operacao/bootstrap.test.mjs verifica a correspondência entre origin canônico e o endereço usado pela CLI e valida os controles gerados. Antes da correção, a asserção do repositório falha na main: mla versus lessentiel. Depois, os dois casos passam. bb verify passa. Nenhum caminho configurado do artefato existe nesta manutenção: comando.sh aplica a regra nativa de Fundação e adia npm/build até a aplicação entrar pela release; os comandos foram conservados integralmente, sem esvaziar ou enfraquecer CI. Testes do produto continuam obrigatórios na candidata completa.
 
 ## Alternativas e erros
-HTTP307 em mutações pelo nome antigo reproduzido na CI do PR46. Renomear o repositório repetidamente ou editar scripts do framework foi descartado; corrigir o controle na fonte é a decisão. A main inicial não é um checkout do produto instalável. Falha de revisão, CI, publicação Wiki ou gate interrompe a manutenção. A janela 12:00–21:00 UTC continua em vigor; aprovação conversacional não altera autonomy.toml.
+HTTP307 em mutações pelo nome antigo reproduzido na CI do PR46. Adotar o nome antigo como solução permanente ou editar scripts do framework foi descartado. Houve restauração temporária do nome original para validar a configuração antiga da base; o mesmo repositório foi devolvido ao endereço canônico antes do merge. corrigir o controle na fonte é a decisão. A main inicial não é um checkout do produto instalável. Falha de revisão, CI, publicação Wiki ou gate interrompe a manutenção. A janela 12:00–21:00 UTC continua em vigor; aprovação conversacional não altera autonomy.toml.
 
 ## Permissões
 Mantém gate obrigatório, actions por SHA, tokens com escopo mínimo e production restrito à main com aprovação do dono. A operação não lê documentos privados, não muda permissões do produto e não aprova ambiente via API.
 
 ## Resultados
 Main com controles coerentes para receber a release; fonte do programa e bytes da rc.2 preservados até o fluxo formal de publicação. Não declara produção concluída. Checklist, auditoria e flags ainda devem ser ligados à próxima candidata antes do Publish.
+
+## Integração #52
+A manutenção PR50 entrou na main em c3b6fdf. A tarefa #52 combina seus controles com o inventário integral da aplicação, preservando RF-0001/RF-0002 e acrescentando RF-0003. A ordem do dono autoriza leitor-avancado em production. Não há alteração de código do leitor, dependências ou testes protegidos; os testes operacionais recebem apenas a formatação existente. A candidata seguinte deve ser rc.3, sem sobrescrever rc.2. Produção ainda pendente dos portões e da aprovação do ambiente.

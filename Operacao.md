@@ -6,7 +6,7 @@ Requisitos locais: Node.js 22.13 ou superior e npm 11. `npm ci` instala dependê
 
 ## Privacidade operacional
 
-A compilação não usa chaves nem envia conteúdo do usuário. O pacote de teste instala manualmente; permissões para ativação automática são concedidas pelo navegador, uma origem por vez. Um artefato para teste precisa ser conferido no navegador indicado pela candidata. Produção permanece desligada até homologação.
+A compilação não usa chaves nem envia conteúdo do usuário. O pacote de teste instala manualmente; permissões para ativação automática são concedidas pelo navegador, uma origem por vez. Um artefato para teste precisa ser conferido no navegador indicado pela candidata. A rc.2 foi homologada pelo dono; a flag de produção foi autorizada na preparação #52. Isso não substitui a publicação do pacote pelo fluxo protegido.
 
 ## Limitações conhecidas
 
@@ -50,3 +50,6 @@ Repositório oficial: https://github.com/BrunodosSantosVaz/lessentiel. O quadro 
 
 ## Primeira publicação — preparação17/10/2026
 Rc.2 aprovada pelo dono. Regularizar #49 pela manutenção do plano de controle, registrar checklist/auditoria e flags na release e gerar candidata coerente. [[Bootstrap-producao]]; [[Auditoria-2026-10-17]]. Respeitar janela12–21UTC; nunca aprovar production por API. Aguardando execução dos portões, sem produção concluída.
+
+## Preparação #52
+PR50 integrado à main. Inventário completo, checklist de produção e flag autorizada reunidos na release; próxima candidata rc.3. As variáveis MLA_FEATURE_READER, MLA_TEST_MODE e BB_CANDIDATE_TAG controlam apenas a compilação; não há variáveis ou chaves para o usuário instalado. Conferir ausência de adaptador sintético no ZIP. A rc.3 não altera o código funcional da rc.2 aprovada. A publicação estável ainda não foi concluída.

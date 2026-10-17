@@ -81,3 +81,8 @@ Publicação da candidata e digest devem ser conferidos após o workflow; não e
 - Preferência de abertura automática nomeada para HTML local; PDFs exigem ativação explícita.
 
 A candidata será publicada após CI e revisão independente. Conferir versão/digest na release; homologação humana e produção estável continuam pendentes. A URL exata do G1 não pôde ser acessada nesta sessão; a reprodução automatizada é sintética.
+
+### Preparação operacional #52
+- Controles de produção e inventário completo reunidos após manutenção PR50.
+- Flag de produção autorizada pelo dono após homologação da rc.2; nenhuma alteração do código do leitor.
+- Nova candidata rc.3 necessária pelos metadados; publicação estável continua pendente dos portões.

@@ -72,3 +72,6 @@ Dono aprovou rc.2 e produção. Main ainda era Fundação inicial, sem aplicaç�
 A main inicial ainda guardava o plano original na raiz pública. A manutenção preserva seu conteúdo integral em Plano-original na Wiki antes de remover somente a cópia rastreada da main; o arquivo pessoal do checkout original não é alterado.
 
 Na manutenção sem aplicação, CodeQL detectou JavaScript pela stack do repositório, mas o checkout inicial só tinha Python/framework e metadados. Os dois testes operacionais foram portados de unittest para node:test da stack do projeto, com as mesmas asserções e sem dependências, para manter um teste real e analisável de JavaScript nesse plano de controle. Não adicionar código fictício nem desligar scanner para satisfazer a detecção.
+
+## Integração #52
+PR50 publicou os controles na main c3b6fdf. A junção à aplicação conflitou somente no README/manifesto: preservar o inventário completo da aplicação e incorporar RF-0003, nunca substituí-lo pelo inventário reduzido da manutenção. Código funcional idêntico à rc.2; mudança em flags/checklist/Wiki exige rc.3 pelo gate de SHA. O dono autorizou flag e produção; janela e ambiente protegido continuam obrigatórios.

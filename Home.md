@@ -11,10 +11,10 @@ Extensão para ler páginas web e PDFs locais em uma coluna, com temas, tipograf
 - [[Nome, ícones e informações do sistema|Identidade-L-Essentiel]]
 - [[Segurança e privacidade|Seguranca-e-privacidade]]
 
-## Homologação
-A nova candidata preparada é **0.1.0-rc.2**, com PDFs manuais e correções de extração/formatação. A rc.1 permanece no histórico. Consulte [Releases](https://github.com/BrunodosSantosVaz/lessentiel/releases) para disponibilidade, pacote e arquivos de verificação. É uma prévia para teste; homologação no navegador do dono permanece pendente.
+## Versões e publicação
+O dono aprovou a **0.1.0-rc.2** e autorizou produção em 17/10/2026. A preparação operacional #52 exige uma nova candidata rc.3 porque os metadados mudaram; o código do leitor permanece idêntico à rc.2. A publicação estável depende dos portões, da janela 12:00–21:00 UTC e da aprovação do ambiente protegido. Consulte [Releases](https://github.com/BrunodosSantosVaz/lessentiel/releases) para os pacotes efetivamente disponíveis.
 
 ## Referência do projeto
 [[Produto|PRODUTO]] · [[Stack|STACK]] · [[Arquitetura|docs-arquitetura-C4]] · [[Design|DESIGN]] · [[Operação|Operacao]] · [[Changelog|CHANGELOG]]
 
-Código documentado: `1c363e691c63d45ee2a999591df46d611321896e`. Histórico e evidências anteriores permanecem nas páginas de referência.
+Código documentado: `b8fb95b`. Histórico e evidências anteriores permanecem nas páginas de referência.
