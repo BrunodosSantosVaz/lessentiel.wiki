@@ -12,7 +12,7 @@ Extensão para ler páginas web e PDFs locais em uma coluna, com temas, tipograf
 - [[Segurança e privacidade|Seguranca-e-privacidade]]
 
 ## Versão estável
-**L’Essentiel0.1.0** publicado em17/10/2026 após a confirmação humana do ambiente production. [Baixar a versão estável](https://github.com/BrunodosSantosVaz/lessentiel/releases/tag/v0.1.0). O ZIP tem os mesmos bytes da rc.4, com checksum e procedência verificados. Histórico das candidatas preservado.
+**L’Essentiel 0.1.0** publicado em 17/10/2026 após a confirmação humana do ambiente production. [Baixar a versão estável](https://github.com/BrunodosSantosVaz/lessentiel/releases/tag/v0.1.0). O ZIP tem os mesmos bytes da rc.4, com checksum e procedência verificados. Histórico das candidatas preservado.
 
 A homologação visual do dono foi na rc.2; rc.3/rc.4 alteraram somente version_name no pacote e passaram por comparação técnica independente. Não presumir novo teste visual manual.
 

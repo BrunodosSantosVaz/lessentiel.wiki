@@ -54,10 +54,10 @@ Rc.2 aprovada pelo dono. Regularizar #49 pela manutenção do plano de controle,
 ## Preparação #52
 PR50 integrado à main. Inventário completo, checklist de produção e flag autorizada reunidos na release; próxima candidata rc.3. As variáveis MLA_FEATURE_READER, MLA_TEST_MODE e BB_RC controlam apenas a compilação; não há variáveis ou chaves para o usuário instalado. Conferir ausência de adaptador sintético no ZIP. A rc.3 não altera o código funcional da rc.2 aprovada. A publicação estável ainda não foi concluída.
 
-## Janela autorizada em17/10/2026
+## Janela autorizada em 17/10/2026
 O dono autorizou explicitamente publicar agora após o bloqueio horário da simulação39000293699. A janela vigente passa a03:00–21:00UTC (00h–18h de Brasília); horários12–21UTC descritos acima são históricos. Mudança limitada ao contrato, com ADR-0011, revisão e sincronização formal. A aprovação humana do ambiente production permanece obrigatória. [[docs-decisoes-ADR-0011-janela-publicacao]].
 
-## Produção0.1.0 —17/10/2026
-Publish39001345753 concluiu com sucesso após confirmação humana. PR46 integrado à main4f69e2025992e8be9421ac605855985cee0ea0f4, tag imutávelv0.1.0, épico15Done e milestone fechado. ZIP896998bytes, SHA-256 b21d2213f2224e6d54d57e636e2fbf55a779c1751943bccda030cb0b65476705, idêntico à rc.4. Sem recompilação na promoção. A janela vigente é03:00–21:00UTC.
+## Produção 0.1.0 — 17/10/2026
+Publish 39001345753 concluiu com sucesso após confirmação humana. PR 46 integrado à main 4f69e2025992e8be9421ac605855985cee0ea0f4, tag imutável v0.1.0, épico #15 em Done e milestone fechado. ZIP de 896998 bytes, SHA-256 b21d2213f2224e6d54d57e636e2fbf55a779c1751943bccda030cb0b65476705, idêntico à rc.4. Sem recompilação na promoção. A janela vigente é 03:00–21:00UTC.
 
 Após o primeiro tag estável, DOC-17 exige literalmente docs/design/icone.svg, mesmo em repositório público com identidade funcional em assets/brand e public/icons. A manutenção registra nesse caminho o mesmo SVG aprovado e o declara arquivo funcional; não alterar framework nem desligar o check. O retorno à develop leva somente testes já aprovados e exige o recibo da decisão original, sem modificar seu conteúdo.
