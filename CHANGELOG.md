@@ -90,6 +90,9 @@ A candidata será publicada após CI e revisão independente. Conferir versão/d
 ## Publicação confirmada —0.1.0
 Produção em 17/10/2026, run 39001345753 concluído com sucesso, aprovação humana do ambiente production. Promovidos os mesmos bytes da rc.4; sem reconstrução. Correções G1/PDF manual e rebranding incluídos. A manutenção documental posterior conserva a cópia canônica do ícone e não altera o ZIP distribuído.
 
+## Publicação na Chrome Web Store
+A versão 0.1.1 foi publicada na [Chrome Web Store](https://chromewebstore.google.com/detail/l%E2%80%99essentiel/fcenhpjbliogldghnalpcnibefemhdof) em 18/10/2026. O pacote e o código do leitor não mudaram por essa publicação.
+
 ## [0.1.1]
 
 ### Corrigido

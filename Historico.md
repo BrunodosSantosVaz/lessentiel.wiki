@@ -7,6 +7,7 @@
 | 2026-10-15 | Testes e implementação do MVP (#16, #18, #19, #20; PRs #22–#25) | Integrados na develop, nove cenários de aceite passam; sem release |
 | 2026-10-15 | Reconciliação da tarefa #17 | Escopo duplicado da #16; cancelada após conferir a suíte existente |
 | 2026-10-15 | Consolidação documental #21 | Proposta para revisão; candidata e homologação ainda pendentes |
+| 2026-10-18 | Publicação na Chrome Web Store | Extensão publicada e disponível ao público |
 
 | 2026-10-15 | Correção #26 e PR #28 | Integrada em `07e79a9`, com revisão independente e CI verde; reteste do dono pendente |
 

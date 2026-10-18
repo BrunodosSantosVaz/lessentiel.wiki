@@ -4,6 +4,10 @@
 
 A extensão L’Essentiel atende páginas web e arquivos PDF locais em navegadores baseados em Chromium. A extração e as preferências ficam no dispositivo. O MVP não usa conta, backend ou envio de conteúdo.
 
+## Instalação pela Chrome Web Store
+
+A forma recomendada de instalar é pela [página do L’Essentiel na Chrome Web Store](https://chromewebstore.google.com/detail/l%E2%80%99essentiel/fcenhpjbliogldghnalpcnibefemhdof). Escolha **Usar no Chrome** (ou **Adicionar ao Chrome**) e confirme as permissões. Navegadores Chromium, como Edge e Brave, também aceitam extensões da loja. A loja atualiza a extensão automaticamente. Para ler PDFs locais, ative o acesso a URLs de arquivo nos detalhes da extensão.
+
 ## Pacote de teste
 
 O pacote universal experimental é gerado no projeto com `npm run package:test`, após `npm ci`. Ele habilita o leitor sem as permissões sintéticas do modo de testes. Extraia o ZIP em uma pasta local. No Edge (`edge://extensions`), Chrome (`chrome://extensions`) ou Brave (`brave://extensions`), ative o modo de desenvolvedor e escolha **Carregar sem compactação**, apontando para a pasta que contém `manifest.json` diretamente. O ZIP tem o manifesto na raiz; a pasta não precisa se chamar `chrome-mv3`.

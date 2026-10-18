@@ -18,7 +18,7 @@ Páginas cheias de distrações e PDFs técnicos em colunas dificultam leituras 
 
 ## Onde roda
 
-Extensão para navegadores Chromium. Edge e Brave são prioritários; Chrome, Opera e Vivaldi são compatibilidade desejada. Abrange páginas web normais e PDFs locais com texto selecionável. A disponibilidade nas lojas ainda precisa ser verificada; a distribuição atual é manual.
+Extensão para navegadores Chromium. Edge e Brave são prioritários; Chrome, Opera e Vivaldi são compatibilidade desejada. Abrange páginas web normais e PDFs locais com texto selecionável. A extensão está publicada na [Chrome Web Store](https://chromewebstore.google.com/detail/l%E2%80%99essentiel/fcenhpjbliogldghnalpcnibefemhdof); o ZIP das Releases continua disponível para instalação manual.
 
 ## Login e perfis de acesso
 

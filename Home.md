@@ -11,6 +11,9 @@ Extensão para ler páginas web e PDFs locais em uma coluna, com temas, tipograf
 - [[Nome, ícones e informações do sistema|Identidade-L-Essentiel]]
 - [[Segurança e privacidade|Seguranca-e-privacidade]]
 
+## Instalação
+O L’Essentiel está disponível na [Chrome Web Store](https://chromewebstore.google.com/detail/l%E2%80%99essentiel/fcenhpjbliogldghnalpcnibefemhdof). Em Chrome, Edge, Brave e outros navegadores Chromium, basta abrir a página e adicionar a extensão. Veja [[Uso-e-instalacao]].
+
 ## Versões
 Consulte [Releases](https://github.com/BrunodosSantosVaz/lessentiel/releases) para versões estáveis, prévias e pacotes efetivamente disponíveis. O primeiro lançamento estável, 0.1.0, foi publicado em 17/10/2026. A correção da identificação de versão na instalação está em [[Correcao-versao-60]].
 

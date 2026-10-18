@@ -22,7 +22,7 @@ Não há banco. `chrome.storage.local` guarda somente preferências e a lista de
 
 ## Tipo de entrega e alvo
 
-Perfil `compiled`, sistema `universal`: ZIP da extensão Chromium. Instalação de teste por `Load unpacked` no Edge, Brave ou Chrome. Sem publicação em lojas nesta etapa.
+Perfil `compiled`, sistema `universal`: ZIP da extensão Chromium. Instalação de teste por `Load unpacked` no Edge, Brave ou Chrome. A extensão também está publicada na [Chrome Web Store](https://chromewebstore.google.com/detail/l%E2%80%99essentiel/fcenhpjbliogldghnalpcnibefemhdof); a instalação manual continua disponível para testes.
 
 ## Arquitetura
 
